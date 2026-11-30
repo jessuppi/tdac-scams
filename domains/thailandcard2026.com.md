@@ -46,6 +46,20 @@ These provisions are particularly concerning given the compulsory strike-off pro
 
 The available evidence does not establish that customer information has been sold, improperly retained, or otherwise misused.
 
+## Billing or Service Issues
+
+Multiple Trustpilot reviews published between March and July 2026 allege that thailandcard2026.com imposed additional charges following customers' initial TDAC purchases.[^13]
+
+A March 18 reviewer reported paying €55 per traveler before encountering an additional allegedly unauthorized charge of €43 per traveler. An April 22 reviewer reported a second charge of $49.99 approximately one month after the original purchase. A July 6 reviewer reported an unexpected additional charge of €49.99. All three described difficulties obtaining responses or refunds.[^13]
+
+A separate report submitted to the Better Business Bureau's Scam Tracker on March 8, 2026, describes a similar experience involving two charges of $59.99, totaling $119.98. The complainant reported closing their debit card after discovering the second transaction.[^14]
+
+The operator responded to several Trustpilot complaints by requesting order identification details and emphasizing its status as a private travel assistance provider. These public responses do not establish whether the disputed transactions were subsequently resolved.[^13]
+
+The website's Refund Policy also refers to a refund eligibility period without specifying its duration, leaving customers uncertain about the deadline for submitting refund requests.[^15]
+
+These repeated complaints raise concerns about payment authorization, billing transparency, refund procedures, and customer support. However, the available evidence does not independently establish that unauthorized transactions occurred or that the operator deliberately misused customer payment information.
+
 [^1]: `https://thailandcard2026.com/terms-of-use`
 [^2]: https://find-and-update.company-information.service.gov.uk/company/16399357
 [^3]: https://find-and-update.company-information.service.gov.uk/company/16399357/filing-history
@@ -58,3 +72,6 @@ The available evidence does not establish that customer information has been sol
 [^10]: https://tdac.immigration.go.th/manual/en/faq.html
 [^11]: https://colombo.thaiembassy.org/en/publicservice/thailand-digital-arrival-card-tdac
 [^12]: `https://thailandcard2026.com/privacy-policy`
+[^13]: https://www.trustpilot.com/review/thailandcard2026.com
+[^14]: https://www.bbb.org/scamtracker/lookupscam/1216226
+[^15]: `https://thailandcard2026.com/refund-policy`
