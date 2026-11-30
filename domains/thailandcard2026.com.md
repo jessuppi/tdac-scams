@@ -74,7 +74,11 @@ A separate report submitted to the Better Business Bureau's Scam Tracker on Marc
 
 The operator responded to several Trustpilot complaints by requesting order identification details and emphasizing its status as a private travel assistance provider. These public responses do not establish whether the disputed transactions were subsequently resolved.[^13]
 
-The website's Refund Policy also refers to a refund eligibility period without specifying its duration, leaving customers uncertain about the deadline for submitting refund requests.[^15]
+Thailandcard2026.com publishes potentially conflicting refund conditions across its Terms of Use and Refund Policy. Its Terms of Use state that fees may become nonrefundable once an application has been reviewed, prepared, processed, or submitted. However, its separate Refund Policy allows potential refunds following official rejection, service failures, or government system changes.[^1][^15]
+
+The Refund Policy also excludes requests submitted outside a specified eligibility period without actually defining that period. Furthermore, its requirement for proof of official rejection may create difficulties for travelers because TDAC is an arrival-information registration rather than a conventional visa approval process.[^10][^15]
+
+These provisions leave customers uncertain about when their payments become nonrefundable, which contractual conditions take precedence, and what documentation is necessary to obtain a refund.
 
 These repeated complaints raise concerns about payment authorization, billing transparency, refund procedures, and customer support. However, the available evidence does not independently establish that unauthorized transactions occurred or that the operator deliberately misused customer payment information.
 
