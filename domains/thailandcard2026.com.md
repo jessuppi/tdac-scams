@@ -128,6 +128,8 @@ The available evidence does not establish whether the companies act as independe
 
 ## Billing or Service Issues
 
+### Direct Customer Complaints
+
 Multiple Trustpilot reviews published between March and July 2026 allege that thailandcard2026.com imposed additional charges following customers' initial TDAC purchases.[^13]
 
 A March 18 reviewer reported paying €55 per traveler before encountering an additional allegedly unauthorized charge of €43 per traveler. An April 22 reviewer reported a second charge of $49.99 approximately one month after the original purchase. A July 6 reviewer reported an unexpected additional charge of €49.99. All three described difficulties obtaining responses or refunds.[^13]
@@ -136,23 +138,33 @@ A separate report submitted to the Better Business Bureau's Scam Tracker on Marc
 
 The operator responded to several Trustpilot complaints by requesting order identification details and emphasizing its status as a private travel assistance provider. These public responses do not establish whether the disputed transactions were subsequently resolved.[^13]
 
+These repeated complaints raise concerns about payment authorization, billing transparency, refund procedures, and customer support. However, the available evidence does not independently establish that unauthorized transactions occurred or that the operator deliberately misused customer payment information.
+
+### Conflicting Refund Conditions
+
 Thailandcard2026.com publishes potentially conflicting refund conditions across its Terms of Use and Refund Policy. Its Terms of Use state that fees may become nonrefundable once an application has been reviewed, prepared, processed, or submitted. However, its separate Refund Policy allows potential refunds following official rejection, service failures, or government system changes.[^1][^15]
 
 The Refund Policy also excludes requests submitted outside a specified eligibility period without actually defining that period. Furthermore, its requirement for proof of official rejection may create difficulties for travelers because TDAC is an arrival-information registration rather than a conventional visa approval process.[^10][^15]
 
 These provisions leave customers uncertain about when their payments become nonrefundable, which contractual conditions take precedence, and what documentation is necessary to obtain a refund.
 
-These repeated complaints raise concerns about payment authorization, billing transparency, refund procedures, and customer support. However, the available evidence does not independently establish that unauthorized transactions occurred or that the operator deliberately misused customer payment information.
+### Recurring Membership Services
+
+OneClubVIP's own website advertises a seven-day free trial followed by a recurring membership fee of $49.99 per month. This matches the subscription conditions described in the arrivalcardonline.com complaint and several disputed transaction amounts reported by TDAC customers.[^13][^28][^30][^31]
+
+GrowthSuites LLC additionally acknowledges that OneClubVIP purchases and membership payments may appear under the GrowthSuites name on customer bank statements, rather than the name of the service purchased.[^32]
+
+Its October 2026 refund and cancellation policy states that terminating a membership prevents future renewals but does not automatically refund an existing billing period.[^33]
+
+GrowthSuites LLC's Terms and Conditions, updated October 29, 2026, state that recurring subscriptions require explicit customer consent and advance disclosure of renewal prices, billing intervals, and cancellation procedures.[^29]
+
+### Related Payment Complaints
 
 Additional concerns arise from customer complaints involving `arrivalcardonline.com`, another commercial arrival card service using the `travelgroupjs.com` customer support domain.[^28]
 
 On September 8, 2026, a Trustpilot reviewer reported being enrolled in a OneClubVIP membership while purchasing Curaçao arrival card assistance. The reviewer described a seven-day free trial followed by recurring monthly charges of $49.99 and alleged that completing the arrival card application required accepting the membership.[^28]
 
 In its September 11 response, the operator acknowledged the membership arrangement but maintained that its subscription conditions were displayed before confirmation. It also directed the customer to its `travelgroupjs.com` support channel to investigate the cancellation and billing concerns.[^28]
-
-GrowthSuites LLC's Terms and Conditions, updated October 29, 2026, state that recurring subscriptions require explicit customer consent and advance disclosure of renewal prices, billing intervals, and cancellation procedures.[^29]
-
-The shared customer support infrastructure and similarities between the reported transaction amounts warrant further investigation into whether comparable membership arrangements were offered through thailandcard2026.com. However, the available evidence does not establish that its customers were enrolled in OneClubVIP or that their disputed transactions originated from membership subscriptions.
 
 Trustpilot reviews concerning `travelgroupjspay.com`, the payment-support domain associated with GrowthSuites LLC, provide further evidence of reported recurring billing issues involving Thai arrival card services.[^25][^30]
 
@@ -162,15 +174,7 @@ The June and July reviewers reported referring the disputed transactions to thei
 
 These complaints are particularly relevant because the payment-support portal explicitly acknowledges processing both travel documentation payments and recurring OneClubVIP membership charges.[^25]
 
-The recurring transaction amounts and similarities across customer complaints reinforce concerns about subscription disclosure and payment authorization within the associated commercial network. However, these reports do not independently establish which application websites initiated the transactions or whether the customers knowingly accepted subscription conditions.
-
-OneClubVIP's own website advertises a seven-day free trial followed by a recurring membership fee of $49.99 per month. This matches the subscription conditions described in the arrivalcardonline.com complaint and several disputed transaction amounts reported by TDAC customers.[^13][^28][^30][^31]
-
-GrowthSuites LLC additionally acknowledges that OneClubVIP purchases and membership payments may appear under the GrowthSuites name on customer bank statements, rather than the name of the service purchased.[^32]
-
-Its October 2026 refund and cancellation policy states that terminating a membership prevents future renewals but does not automatically refund an existing billing period.[^33]
-
-These first-party disclosures corroborate the existence, pricing, and recurring nature of the associated membership service. However, matching transaction amounts alone cannot establish that the disputed TDAC charges originated from OneClubVIP subscriptions.
+Taken together, the shared customer support infrastructure, published membership conditions, and recurring transaction amounts indicate a potential connection between commercial arrival card purchases and recurring subscription charges. However, the available evidence does not independently establish whether thailandcard2026.com customers were enrolled in OneClubVIP, whether they knowingly authorized recurring payments, or which corporate entity initiated the disputed transactions.
 
 [^1]: `https://thailandcard2026.com/terms-of-use`
 [^2]: https://find-and-update.company-information.service.gov.uk/company/16399357
