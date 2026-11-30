@@ -50,6 +50,14 @@ The two websites publish substantially different refund conditions. Enterthailan
 
 These overlapping corporate disclosures and differing contractual conditions raise questions about the consistency of the operator's commercial practices and which policies govern individual customer transactions. The available evidence indicates a connection between the two websites but does not independently establish shared payment infrastructure or centralized application processing.
 
+Thailandcard2026.com directs customers to a support email using the `travelgroupjs.com` domain. However, that domain operates a payment assistance portal identifying GrowthSuites LLC, rather than Group Travel JS LTD, as its responsible corporate entity.[^1][^25][^26]
+
+The portal identifies Thailand among the destinations covered by its travel documentation services and explains that customer transactions may appear under `travelgroupjspay.com` on bank statements. It also provides billing, cancellation, and refund support for OneClubVIP, a recurring travel membership service.[^25]
+
+GrowthSuites LLC independently identifies itself as the company behind OneClubVIP and markets three interconnected commercial services: travel documentation assistance, eSIM connectivity, and travel memberships.[^27]
+
+These disclosures indicate a broader commercial relationship involving immigration assistance, payment support, and recurring subscription services. However, the available evidence does not establish the precise corporate relationship between Group Travel JS LTD and GrowthSuites LLC or whether the additional charges reported by thailandcard2026.com customers resulted from OneClubVIP subscriptions.
+
 ## Misleading Claims
 
 Thailandcard2026.com repeatedly claims that every international traveler entering Thailand must complete a Thailand Digital Arrival Card (TDAC), without acknowledging applicable exemptions.[^9]
@@ -140,3 +148,6 @@ These repeated complaints raise concerns about payment authorization, billing tr
 [^22]: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-be-informed/
 [^23]: https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-pecr-rules
 [^24]: `https://thailandcard2026.com/application/01a22228-551c-71dd-9ac3-eb83fa584902`
+[^25]: `https://travelgroupjs.com/`
+[^26]: `https://travelgroupjs.com/legal`
+[^27]: `https://growthsuites.com/`
