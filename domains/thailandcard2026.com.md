@@ -78,6 +78,8 @@ Collectively, these corporate disclosures document connections between multiple 
 
 ## Misleading Claims
 
+### TDAC Requirements and Processing
+
 Thailandcard2026.com repeatedly claims that every international traveler entering Thailand must complete a Thailand Digital Arrival Card (TDAC), without acknowledging applicable exemptions.[^9]
 
 However, Thailand's official immigration guidance exempts travelers transiting without passing through immigration control and those entering using a Border Pass. The website's blanket statements could encourage exempt travelers to purchase unnecessary registration assistance.[^10][^11]
@@ -85,6 +87,8 @@ However, Thailand's official immigration guidance exempts travelers transiting w
 The website also promotes expert application review as a means of facilitating faster immigration clearance. However, it provides no independently verifiable evidence that purchasing its commercial assistance results in faster border processing compared with correctly completing the free government registration.[^9]
 
 Although the website acknowledges its private status and explains that official TDAC registration is free, these promotional claims could create misleading expectations about the necessity and benefits of its paid service.
+
+### Passport and Visa Requirements
 
 Thailandcard2026.com's travel guides incorrectly present six months of passport validity beyond a traveler's intended departure from Thailand as a universal entry requirement. This assertion appears in multiple articles, including its 2026 visa and digital arrival card guides.[^4][^7][^8]
 
@@ -94,7 +98,7 @@ The website's guides also claim that travelers ineligible for visa exemption mus
 
 Under Thailand's revised immigration rules effective September 15, 2026, ordinary passport holders from three countries and territories remain eligible for VoA.[^20]
 
-These inaccuracies could cause travelers to renew passports unnecessarily, incur avoidable visa application expenses, or misunderstand their immigration eligibility. Such errors are particularly concerning for a commercial service promoting professional expertise in Thailand's entry requirements.
+### Application Form Discrepancies
 
 Thailandcard2026.com's publicly accessible application form focuses on air arrivals, requesting a flight number without displaying an alternative mode of transportation for travelers entering Thailand by land or sea. The form also does not display a health declaration section.[^24]
 
@@ -102,7 +106,7 @@ Thailand's official TDAC system supports multiple modes of transportation and in
 
 These differences raise questions about whether the commercial application form adequately accommodates all travelers and collects the information necessary for accurate immigration registration, particularly given the website's advertised professional verification and application review services.[^9]
 
-The available evidence does not establish whether the operator collects missing information through subsequent communications or other application procedures.
+These discrepancies undermine the credibility of thailandcard2026.com's advertised professional expertise in Thai immigration procedures. Inaccurate entry guidance and incomplete application fields could result in unnecessary expenses, incorrect registration information, or disrupted travel arrangements. However, the available evidence does not establish whether the operator corrects these deficiencies during subsequent application processing or whether individual travelers have experienced immigration difficulties as a direct result.
 
 ## Privacy Concerns
 
