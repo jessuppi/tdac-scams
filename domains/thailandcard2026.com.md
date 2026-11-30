@@ -4,6 +4,16 @@ Last updated: November 30, 2026
 
 Part of the [Thailand TDAC Scam Tracker](https://github.com/jessuppi/tdac-scams).
 
+## Deceptive Promotion
+
+Thailandcard2026.com publishes immigration and travel guides attributed to James Walcott, identified as a "Senior Travel Writer." His biography claims more than eight years of experience covering Caribbean travel, immigration, and culture. The same author name, professional title, and biography appear on the separately branded commercial TDAC websites `thaitouristvisa.com` and `thailandarrivalcard2025.com`.[^4][^5][^6]
+
+Furthermore, thailandcard2026.com publishes substantially identical articles under different titles, including "Your First Trip to Thailand 2026," "Thailand Visa and Entry Guide 2026," and "Thailand Digital Arrival Card 2026." These articles target different travel and immigration search queries while directing readers toward the website's commercial TDAC application service.[^4][^7][^8]
+
+These publishing practices raise concerns about the authenticity of the website's editorial expertise and the use of repetitive content to attract travelers searching for official immigration information.
+
+The available evidence suggests shared publishing resources or templates across multiple commercial TDAC websites but does not establish that the author's identity is fabricated or that the websites share common ownership.
+
 ## Hidden Disclosures
 
 Thailandcard2026.com identifies Group Travel JS LTD as its operator. However, the company's registered office information published in the website's Terms of Use contradicts official Companies House records, despite the terms being dated more than two months after the registered office was changed.[^1][^2][^3]
@@ -17,3 +27,8 @@ These discrepancies raise concerns about the accuracy of the website's corporate
 [^1]: `https://thailandcard2026.com/terms-of-use`
 [^2]: https://find-and-update.company-information.service.gov.uk/company/16399357
 [^3]: https://find-and-update.company-information.service.gov.uk/company/16399357/filing-history
+[^4]: `https://thailandcard2026.com/blog/thailand-visa-and-entry-guide-2026`
+[^5]: `https://thaitouristvisa.com/blog/thai-tourist-visa-guide-2026`
+[^6]: `https://thailandarrivalcard2025.com/blog/thailand-for-couples-2026`
+[^7]: `https://thailandcard2026.com/blog/your-first-trip-to-thailand-2026`
+[^8]: `https://thailandcard2026.com/blog/thailand-digital-arrival-card-2026`
