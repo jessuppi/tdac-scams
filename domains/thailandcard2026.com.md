@@ -24,6 +24,16 @@ Companies House initiated compulsory strike-off proceedings against the company 
 
 These discrepancies raise concerns about the accuracy of the website's corporate disclosures and the identity of the entity responsible for customer payments and sensitive passport information. However, the available evidence does not establish criminal wrongdoing or unauthorized use of the company's identity.
 
+## Misleading Claims
+
+Thailandcard2026.com repeatedly claims that every international traveler entering Thailand must complete a Thailand Digital Arrival Card (TDAC), without acknowledging applicable exemptions.[^9]
+
+However, Thailand's official immigration guidance exempts travelers transiting without passing through immigration control and those entering using a Border Pass. The website's blanket statements could encourage exempt travelers to purchase unnecessary registration assistance.[^10][^11]
+
+The website also promotes expert application review as a means of facilitating faster immigration clearance. However, it provides no independently verifiable evidence that purchasing its commercial assistance results in faster border processing compared with correctly completing the free government registration.[^9]
+
+Although the website acknowledges its private status and explains that official TDAC registration is free, these promotional claims could create misleading expectations about the necessity and benefits of its paid service.
+
 [^1]: `https://thailandcard2026.com/terms-of-use`
 [^2]: https://find-and-update.company-information.service.gov.uk/company/16399357
 [^3]: https://find-and-update.company-information.service.gov.uk/company/16399357/filing-history
@@ -32,3 +42,6 @@ These discrepancies raise concerns about the accuracy of the website's corporate
 [^6]: `https://thailandarrivalcard2025.com/blog/thailand-for-couples-2026`
 [^7]: `https://thailandcard2026.com/blog/your-first-trip-to-thailand-2026`
 [^8]: `https://thailandcard2026.com/blog/thailand-digital-arrival-card-2026`
+[^9]: `https://thailandcard2026.com/`
+[^10]: https://tdac.immigration.go.th/manual/en/faq.html
+[^11]: https://colombo.thaiembassy.org/en/publicservice/thailand-digital-arrival-card-tdac
