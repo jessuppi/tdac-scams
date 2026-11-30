@@ -114,6 +114,8 @@ These discrepancies undermine the credibility of thailandcard2026.com's advertis
 
 ## Privacy Concerns
 
+### Data Retention and Business Transfers
+
 Thailandcard2026.com collects sensitive passport information, personal details, travel itineraries, payment information, and website usage data through its commercial TDAC service.[^12]
 
 Although its Privacy Policy states that personal information is not sold, it permits the transfer of customer information during corporate mergers, acquisitions, business transfers, or asset sales.[^12]
@@ -122,7 +124,9 @@ The Privacy Policy does not specify how long passport information or other sensi
 
 These provisions are particularly concerning given the compulsory strike-off proceedings involving its declared operator, Group Travel JS LTD. Customers are provided with limited information about how their sensitive personal data would be handled if the company ceased operations or transferred its business assets.[^3][^12]
 
-The available evidence does not establish that customer information has been sold, improperly retained, or otherwise misused.
+The available evidence does not establish that customer information has been sold.
+
+### International Transfers and Tracking Technologies
 
 Thailandcard2026.com's Privacy Policy identifies a UK-registered company as its data controller but does not explicitly explain the international transfer of customer information, the countries in which personal data may be processed, or the safeguards applicable to overseas transfers.[^12]
 
@@ -130,7 +134,9 @@ The website's separate Cookie Policy permits the use of marketing cookies, adver
 
 The UK's Information Commissioner's Office (ICO) identifies international data transfer disclosures and clear information about third-party tracking technologies and cookie durations as important components of data protection transparency.[^22][^23]
 
-These omissions make it difficult for travelers to assess how their personal information may be processed or shared beyond the immediate immigration registration service. However, the available evidence does not establish that passport information is shared with advertising networks or that tracking technologies operate without valid consent.
+The available evidence does not establish that passport information is shared with advertising networks or that tracking technologies operate without valid consent.
+
+### Data Controller Responsibilities
 
 Thailandcard2026.com's Privacy Policy identifies Group Travel JS LTD as its data controller and permits information sharing with external customer support and payment processing providers without specifically identifying GrowthSuites LLC.[^12]
 
@@ -141,6 +147,8 @@ GrowthSuites LLC's October 2026 Privacy Policy explicitly limits its scope to it
 These disclosures leave uncertainty about the respective data protection responsibilities of the UK and US companies, particularly when travelers submit sensitive identity information while seeking refunds, application assistance, or subscription cancellations.
 
 The available evidence does not establish whether the companies act as independent data controllers, joint controllers, or data processors on behalf of one another.
+
+Collectively, these disclosures provide insufficient clarity about the retention, international transfer, and corporate handling of sensitive traveler information. The involvement of multiple corporate entities and the compulsory strike-off proceedings affecting the declared UK operator create additional uncertainty regarding accountability and the continued protection of customer data. However, the available evidence does not establish unauthorized data transfers, improper retention, unlawful tracking, or actual misuse of personal information.
 
 ## Billing or Service Issues
 
