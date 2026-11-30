@@ -34,6 +34,18 @@ The website also promotes expert application review as a means of facilitating f
 
 Although the website acknowledges its private status and explains that official TDAC registration is free, these promotional claims could create misleading expectations about the necessity and benefits of its paid service.
 
+## Privacy Concerns
+
+Thailandcard2026.com collects sensitive passport information, personal details, travel itineraries, payment information, and website usage data through its commercial TDAC service.[^12]
+
+Although its Privacy Policy states that personal information is not sold, it permits the transfer of customer information during corporate mergers, acquisitions, business transfers, or asset sales.[^12]
+
+The Privacy Policy does not specify how long passport information or other sensitive immigration records are retained after TDAC registration has been completed. Instead, it permits continued retention for broadly defined administrative, legal, and internal record-keeping purposes.[^12]
+
+These provisions are particularly concerning given the compulsory strike-off proceedings involving its declared operator, Group Travel JS LTD. Customers are provided with limited information about how their sensitive personal data would be handled if the company ceased operations or transferred its business assets.[^3][^12]
+
+The available evidence does not establish that customer information has been sold, improperly retained, or otherwise misused.
+
 [^1]: `https://thailandcard2026.com/terms-of-use`
 [^2]: https://find-and-update.company-information.service.gov.uk/company/16399357
 [^3]: https://find-and-update.company-information.service.gov.uk/company/16399357/filing-history
@@ -45,3 +57,4 @@ Although the website acknowledges its private status and explains that official 
 [^9]: `https://thailandcard2026.com/`
 [^10]: https://tdac.immigration.go.th/manual/en/faq.html
 [^11]: https://colombo.thaiembassy.org/en/publicservice/thailand-digital-arrival-card-tdac
+[^12]: `https://thailandcard2026.com/privacy-policy`
