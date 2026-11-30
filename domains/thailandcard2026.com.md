@@ -124,6 +124,16 @@ These provisions leave customers uncertain about when their payments become nonr
 
 These repeated complaints raise concerns about payment authorization, billing transparency, refund procedures, and customer support. However, the available evidence does not independently establish that unauthorized transactions occurred or that the operator deliberately misused customer payment information.
 
+Additional concerns arise from customer complaints involving `arrivalcardonline.com`, another commercial arrival card service using the `travelgroupjs.com` customer support domain.[^28]
+
+On September 8, 2026, a Trustpilot reviewer reported being enrolled in a OneClubVIP membership while purchasing Curaçao arrival card assistance. The reviewer described a seven-day free trial followed by recurring monthly charges of $49.99 and alleged that completing the arrival card application required accepting the membership.[^28]
+
+In its September 11 response, the operator acknowledged the membership arrangement but maintained that its subscription conditions were displayed before confirmation. It also directed the customer to its `travelgroupjs.com` support channel to investigate the cancellation and billing concerns.[^28]
+
+GrowthSuites LLC's Terms and Conditions, updated October 29, 2026, state that recurring subscriptions require explicit customer consent and advance disclosure of renewal prices, billing intervals, and cancellation procedures.[^29]
+
+The shared customer support infrastructure and similarities between the reported transaction amounts warrant further investigation into whether comparable membership arrangements were offered through thailandcard2026.com. However, the available evidence does not establish that its customers were enrolled in OneClubVIP or that their disputed transactions originated from membership subscriptions.
+
 [^1]: `https://thailandcard2026.com/terms-of-use`
 [^2]: https://find-and-update.company-information.service.gov.uk/company/16399357
 [^3]: https://find-and-update.company-information.service.gov.uk/company/16399357/filing-history
@@ -151,3 +161,5 @@ These repeated complaints raise concerns about payment authorization, billing tr
 [^25]: `https://travelgroupjs.com/`
 [^26]: `https://travelgroupjs.com/legal`
 [^27]: `https://growthsuites.com/`
+[^28]: https://www.trustpilot.com/review/arrivalcardonline.com
+[^29]: `https://growthsuites.com/terms/`
