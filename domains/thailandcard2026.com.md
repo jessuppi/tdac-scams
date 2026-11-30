@@ -58,6 +58,16 @@ GrowthSuites LLC independently identifies itself as the company behind OneClubVI
 
 These disclosures indicate a broader commercial relationship involving immigration assistance, payment support, and recurring subscription services. However, the available evidence does not establish the precise corporate relationship between Group Travel JS LTD and GrowthSuites LLC or whether the additional charges reported by thailandcard2026.com customers resulted from OneClubVIP subscriptions.
 
+Further inconsistencies appear in the corporate disclosures published by GrowthSuites LLC. The legal information page at `travelgroupjs.com` identifies Florida as the company's jurisdiction, whereas its corporate website identifies GrowthSuites LLC as a Delaware limited liability company formed on November 15, 2022.[^26][^34]
+
+GrowthSuites LLC's Terms and Conditions also identify Delaware as its corporate jurisdiction and specify Delaware law as governing its commercial agreements.[^29]
+
+Furthermore, its corporate website directly advertises Thailand Digital Arrival Card assistance starting at $50, providing additional first-party evidence of its involvement in commercial TDAC services.[^27]
+
+These disclosures raise further questions about the corporate structure behind the associated travel assistance and subscription services, particularly given thailandcard2026.com's identification of a separate UK-registered operator.
+
+The available evidence does not establish whether GrowthSuites LLC maintains registrations in multiple US jurisdictions or whether its inconsistent disclosures reflect outdated corporate information.
+
 ## Misleading Claims
 
 Thailandcard2026.com repeatedly claims that every international traveler entering Thailand must complete a Thailand Digital Arrival Card (TDAC), without acknowledging applicable exemptions.[^9]
@@ -185,3 +195,4 @@ These first-party disclosures corroborate the existence, pricing, and recurring 
 [^31]: `https://oneclubvip.com/`
 [^32]: `https://growthsuites.com/recognize-this-charge`
 [^33]: `https://growthsuites.com/refunds/`
+[^34]: `https://growthsuites.com/company/`
