@@ -16,6 +16,14 @@ The website also provides no independently verifiable evidence that purchasing e
 
 These practices raise concerns about pricing transparency and the perceived benefits of purchasing premium processing, although charging for optional administrative assistance alone does not establish fraud.
 
+Thailandcard2026.com's TDAC application form also promotes an additional mobile internet service, advertising unlimited data, high-speed connectivity, and instant eSIM activation for an additional $4 one-time fee. However, the offer includes a selector for the number of days spent in Thailand without clearly explaining how the selected duration affects the total price.[^16]
+
+The application form does not identify the telecommunications provider, applicable fair-use restrictions, or detailed service conditions. Furthermore, the website's Terms of Use and Refund Policy focus on TDAC assistance without specifically addressing the additional mobile internet service.[^1][^15][^16]
+
+Promoting unrelated commercial products within an immigration registration form raises additional concerns about pricing transparency, informed purchasing decisions, and the distinction between mandatory immigration requirements and optional travel services.
+
+The available evidence does not establish that the eSIM service is automatically selected, incorrectly billed, or otherwise fraudulent.
+
 ## Deceptive Promotion
 
 Thailandcard2026.com publishes immigration and travel guides attributed to James Walcott, identified as a "Senior Travel Writer." His biography claims more than eight years of experience covering Caribbean travel, immigration, and culture. The same author name, professional title, and biography appear on the separately branded commercial TDAC websites `thaitouristvisa.com` and `thailandarrivalcard2025.com`.[^4][^5][^6]
