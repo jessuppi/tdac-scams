@@ -70,6 +70,14 @@ Under Thailand's revised immigration rules effective September 15, 2026, ordinar
 
 These inaccuracies could cause travelers to renew passports unnecessarily, incur avoidable visa application expenses, or misunderstand their immigration eligibility. Such errors are particularly concerning for a commercial service promoting professional expertise in Thailand's entry requirements.
 
+Thailandcard2026.com's publicly accessible application form focuses on air arrivals, requesting a flight number without displaying an alternative mode of transportation for travelers entering Thailand by land or sea. The form also does not display a health declaration section.[^24]
+
+Thailand's official TDAC system supports multiple modes of transportation and includes health declaration information concerning countries visited during the two weeks preceding arrival. The official system also distinguishes between mandatory arrival information and optional departure information.[^10]
+
+These differences raise questions about whether the commercial application form adequately accommodates all travelers and collects the information necessary for accurate immigration registration, particularly given the website's advertised professional verification and application review services.[^9]
+
+The available evidence does not establish whether the operator collects missing information through subsequent communications or other application procedures.
+
 ## Privacy Concerns
 
 Thailandcard2026.com collects sensitive passport information, personal details, travel itineraries, payment information, and website usage data through its commercial TDAC service.[^12]
@@ -131,3 +139,4 @@ These repeated complaints raise concerns about payment authorization, billing tr
 [^21]: `https://thailandcard2026.com/cookie-policy`
 [^22]: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-be-informed/
 [^23]: https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-pecr-rules
+[^24]: `https://thailandcard2026.com/application/01a22228-551c-71dd-9ac3-eb83fa584902`
