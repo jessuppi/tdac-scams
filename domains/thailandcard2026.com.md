@@ -82,6 +82,14 @@ These provisions are particularly concerning given the compulsory strike-off pro
 
 The available evidence does not establish that customer information has been sold, improperly retained, or otherwise misused.
 
+Thailandcard2026.com's Privacy Policy identifies a UK-registered company as its data controller but does not explicitly explain the international transfer of customer information, the countries in which personal data may be processed, or the safeguards applicable to overseas transfers.[^12]
+
+The website's separate Cookie Policy permits the use of marketing cookies, advertising pixels, tracking scripts, and local device identifiers. However, it does not identify specific advertising or analytics providers, individual tracking technologies, or their retention periods.[^21]
+
+The UK's Information Commissioner's Office (ICO) identifies international data transfer disclosures and clear information about third-party tracking technologies and cookie durations as important components of data protection transparency.[^22][^23]
+
+These omissions make it difficult for travelers to assess how their personal information may be processed or shared beyond the immediate immigration registration service. However, the available evidence does not establish that passport information is shared with advertising networks or that tracking technologies operate without valid consent.
+
 ## Billing or Service Issues
 
 Multiple Trustpilot reviews published between March and July 2026 allege that thailandcard2026.com imposed additional charges following customers' initial TDAC purchases.[^13]
@@ -120,3 +128,6 @@ These repeated complaints raise concerns about payment authorization, billing tr
 [^18]: `https://enterthailandonline.com/`
 [^19]: https://mexico.thaiembassy.org/en/page/visa-process-to-apply
 [^20]: https://doha.thaiembassy.org/en/publicservice/tourist-visa-exemption-visa-on-arrival
+[^21]: `https://thailandcard2026.com/cookie-policy`
+[^22]: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-be-informed/
+[^23]: https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-pecr-rules
