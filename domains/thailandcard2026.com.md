@@ -144,6 +144,14 @@ These complaints are particularly relevant because the payment-support portal ex
 
 The recurring transaction amounts and similarities across customer complaints reinforce concerns about subscription disclosure and payment authorization within the associated commercial network. However, these reports do not independently establish which application websites initiated the transactions or whether the customers knowingly accepted subscription conditions.
 
+OneClubVIP's own website advertises a seven-day free trial followed by a recurring membership fee of $49.99 per month. This matches the subscription conditions described in the arrivalcardonline.com complaint and several disputed transaction amounts reported by TDAC customers.[^13][^28][^30][^31]
+
+GrowthSuites LLC additionally acknowledges that OneClubVIP purchases and membership payments may appear under the GrowthSuites name on customer bank statements, rather than the name of the service purchased.[^32]
+
+Its October 2026 refund and cancellation policy states that terminating a membership prevents future renewals but does not automatically refund an existing billing period.[^33]
+
+These first-party disclosures corroborate the existence, pricing, and recurring nature of the associated membership service. However, matching transaction amounts alone cannot establish that the disputed TDAC charges originated from OneClubVIP subscriptions.
+
 [^1]: `https://thailandcard2026.com/terms-of-use`
 [^2]: https://find-and-update.company-information.service.gov.uk/company/16399357
 [^3]: https://find-and-update.company-information.service.gov.uk/company/16399357/filing-history
@@ -174,3 +182,6 @@ The recurring transaction amounts and similarities across customer complaints re
 [^28]: https://www.trustpilot.com/review/arrivalcardonline.com
 [^29]: `https://growthsuites.com/terms/`
 [^30]: https://www.trustpilot.com/review/travelgroupjspay.com
+[^31]: `https://oneclubvip.com/`
+[^32]: `https://growthsuites.com/recognize-this-charge`
+[^33]: `https://growthsuites.com/refunds/`
