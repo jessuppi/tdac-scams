@@ -36,6 +36,8 @@ The available evidence suggests shared publishing resources or templates across 
 
 ## Hidden Disclosures
 
+### Declared Corporate Operator
+
 Thailandcard2026.com identifies Group Travel JS LTD as its operator. However, the company's registered office information published in the website's Terms of Use contradicts official Companies House records, despite the terms being dated more than two months after the registered office was changed.[^1][^2][^3]
 
 Group Travel JS LTD was incorporated on April 22, 2025, under company number 16399357. Its registered business activities concern advertising and media representation services rather than immigration or travel assistance.[^2]
@@ -44,11 +46,15 @@ Companies House initiated compulsory strike-off proceedings against the company 
 
 These discrepancies raise concerns about the accuracy of the website's corporate disclosures and the identity of the entity responsible for customer payments and sensitive passport information. However, the available evidence does not establish criminal wrongdoing or unauthorized use of the company's identity.
 
+### Associated TDAC Websites
+
 A separately branded commercial TDAC website, `enterthailandonline.com`, publishes Terms of Use and a Privacy Policy dated January 2026 that explicitly identify `thailandcard2026.com` as the website operated by Group Travel JS LTD. Its footer also identifies Group Travel JS LTD as the copyright holder.[^18]
 
 The two websites publish substantially different refund conditions. Enterthailandonline.com excludes refunds for applications that have already been processed and submitted, while thailandcard2026.com provides for potential refunds following official rejection under certain circumstances.[^15][^18]
 
 These overlapping corporate disclosures and differing contractual conditions raise questions about the consistency of the operator's commercial practices and which policies govern individual customer transactions. The available evidence indicates a connection between the two websites but does not independently establish shared payment infrastructure or centralized application processing.
+
+### Payment and Subscription Infrastructure
 
 Thailandcard2026.com directs customers to a support email using the `travelgroupjs.com` domain. However, that domain operates a payment assistance portal identifying GrowthSuites LLC, rather than Group Travel JS LTD, as its responsible corporate entity.[^1][^25][^26]
 
@@ -56,7 +62,9 @@ The portal identifies Thailand among the destinations covered by its travel docu
 
 GrowthSuites LLC independently identifies itself as the company behind OneClubVIP and markets three interconnected commercial services: travel documentation assistance, eSIM connectivity, and travel memberships.[^27]
 
-These disclosures indicate a broader commercial relationship involving immigration assistance, payment support, and recurring subscription services. However, the available evidence does not establish the precise corporate relationship between Group Travel JS LTD and GrowthSuites LLC or whether the additional charges reported by thailandcard2026.com customers resulted from OneClubVIP subscriptions.
+The available evidence does not establish whether the additional charges reported by thailandcard2026.com customers resulted from OneClubVIP subscriptions.
+
+### Conflicting Corporate Jurisdictions
 
 Further inconsistencies appear in the corporate disclosures published by GrowthSuites LLC. The legal information page at `travelgroupjs.com` identifies Florida as the company's jurisdiction, whereas its corporate website identifies GrowthSuites LLC as a Delaware limited liability company formed on November 15, 2022.[^26][^34]
 
@@ -64,9 +72,9 @@ GrowthSuites LLC's Terms and Conditions also identify Delaware as its corporate 
 
 Furthermore, its corporate website directly advertises Thailand Digital Arrival Card assistance starting at $50, providing additional first-party evidence of its involvement in commercial TDAC services.[^27]
 
-These disclosures raise further questions about the corporate structure behind the associated travel assistance and subscription services, particularly given thailandcard2026.com's identification of a separate UK-registered operator.
-
 The available evidence does not establish whether GrowthSuites LLC maintains registrations in multiple US jurisdictions or whether its inconsistent disclosures reflect outdated corporate information.
+
+Collectively, these corporate disclosures document connections between multiple commercial arrival card websites, customer support infrastructure, and recurring membership services operating under different corporate identities. However, the precise ownership structure, contractual relationships, payment processing responsibilities, and division of operational control between Group Travel JS LTD and GrowthSuites LLC remain unverified. These uncertainties make it difficult for customers to determine which entity is ultimately responsible for their payments, immigration applications, and sensitive personal information.
 
 ## Misleading Claims
 
