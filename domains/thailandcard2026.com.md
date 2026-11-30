@@ -52,6 +52,16 @@ The website also promotes expert application review as a means of facilitating f
 
 Although the website acknowledges its private status and explains that official TDAC registration is free, these promotional claims could create misleading expectations about the necessity and benefits of its paid service.
 
+Thailandcard2026.com's travel guides incorrectly present six months of passport validity beyond a traveler's intended departure from Thailand as a universal entry requirement. This assertion appears in multiple articles, including its 2026 visa and digital arrival card guides.[^4][^7][^8]
+
+Official Thai embassy guidance instead specifies a minimum of six months of passport validity upon entry into Thailand, although additional conditions may apply to particular travel documents and immigration categories.[^19]
+
+The website's guides also claim that travelers ineligible for visa exemption must obtain a tourist visa before departure, overlooking Thailand's Visa on Arrival (VoA) scheme. This advice contradicts the website's own homepage, which acknowledges the availability of VoA for eligible nationalities.[^4][^8][^9]
+
+Under Thailand's revised immigration rules effective September 15, 2026, ordinary passport holders from three countries and territories remain eligible for VoA.[^20]
+
+These inaccuracies could cause travelers to renew passports unnecessarily, incur avoidable visa application expenses, or misunderstand their immigration eligibility. Such errors are particularly concerning for a commercial service promoting professional expertise in Thailand's entry requirements.
+
 ## Privacy Concerns
 
 Thailandcard2026.com collects sensitive passport information, personal details, travel itineraries, payment information, and website usage data through its commercial TDAC service.[^12]
@@ -100,3 +110,5 @@ These repeated complaints raise concerns about payment authorization, billing tr
 [^16]: `https://thailandcard2026.com/application/01a22228-4bb1-7289-ad84-2262bd8fae3f`
 [^17]: https://www.mots.go.th/mots_en/news/3764
 [^18]: `https://enterthailandonline.com/`
+[^19]: https://mexico.thaiembassy.org/en/page/visa-process-to-apply
+[^20]: https://doha.thaiembassy.org/en/publicservice/tourist-visa-exemption-visa-on-arrival
