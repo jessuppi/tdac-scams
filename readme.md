@@ -146,7 +146,7 @@ This table compares TDAC-related websites against the warning signs listed above
 | [tdac-thailand.com](domains/tdac-thailand.com.md) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [thailandarrivalcard2025.com](domains/thailandarrivalcard2025.com.md) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [thaitouristvisa.com](domains/thaitouristvisa.com.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [thailandcard2026.com](domains/thailandcard2026.com.md) | ? | ? | ✓ | ✓ | ✓ | ? | ? |
+| [thailandcard2026.com](domains/thailandcard2026.com.md) | ? | ? | ✓ | ✓ | ✓ | ✓ | ? |
 | [thetdacguide.com](domains/thetdacguide.com.md) |  |  |  |  |  |  |  |
 | [tdac-thailand.info](domains/tdac-thailand.info.md) |  |  |  |  |  |  |  |
 | [enterthailandready.com](domains/enterthailandready.com.md) |  |  |  |  |  |  |  |
