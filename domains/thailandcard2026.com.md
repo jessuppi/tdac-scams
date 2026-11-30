@@ -4,6 +4,18 @@ Last updated: November 30, 2026
 
 Part of the [Thailand TDAC Scam Tracker](https://github.com/jessuppi/tdac-scams).
 
+## Misleading Fees
+
+Thailandcard2026.com charges travelers $59.99 for standard TDAC processing, $79.99 for expedited processing within four hours, and $109.99 for premium processing within one hour. These charges apply individually to each traveler, including members of the same family or travel group.[^16]
+
+The website's homepage does not publish these prices. Instead, pricing information appears within the application form, following fields requesting sensitive passport, personal, and travel information.[^9][^16]
+
+Although the application form acknowledges that official TDAC registration is free, its pricing section describes the base charge as the cost of the document rather than the cost of optional administrative assistance. This inconsistent terminology could create confusion about whether payment is required to obtain the arrival card.[^16]
+
+The website also provides no independently verifiable evidence that purchasing expedited assistance accelerates government processing. Thailand's official TDAC system provides free registration and supports group submissions of up to ten travelers.[^10][^17]
+
+These practices raise concerns about pricing transparency and the perceived benefits of purchasing premium processing, although charging for optional administrative assistance alone does not establish fraud.
+
 ## Deceptive Promotion
 
 Thailandcard2026.com publishes immigration and travel guides attributed to James Walcott, identified as a "Senior Travel Writer." His biography claims more than eight years of experience covering Caribbean travel, immigration, and culture. The same author name, professional title, and biography appear on the separately branded commercial TDAC websites `thaitouristvisa.com` and `thailandarrivalcard2025.com`.[^4][^5][^6]
@@ -75,3 +87,5 @@ These repeated complaints raise concerns about payment authorization, billing tr
 [^13]: https://www.trustpilot.com/review/thailandcard2026.com
 [^14]: https://www.bbb.org/scamtracker/lookupscam/1216226
 [^15]: `https://thailandcard2026.com/refund-policy`
+[^16]: `https://thailandcard2026.com/application/01a22228-4bb1-7289-ad84-2262bd8fae3f`
+[^17]: https://www.mots.go.th/mots_en/news/3764
