@@ -134,6 +134,16 @@ GrowthSuites LLC's Terms and Conditions, updated October 29, 2026, state that re
 
 The shared customer support infrastructure and similarities between the reported transaction amounts warrant further investigation into whether comparable membership arrangements were offered through thailandcard2026.com. However, the available evidence does not establish that its customers were enrolled in OneClubVIP or that their disputed transactions originated from membership subscriptions.
 
+Trustpilot reviews concerning `travelgroupjspay.com`, the payment-support domain associated with GrowthSuites LLC, provide further evidence of reported recurring billing issues involving Thai arrival card services.[^25][^30]
+
+A May 6, 2026, reviewer reported recurring monthly charges after purchasing Thai arrival card assistance. A June 3 reviewer reported paying £122 for TDAC assistance before experiencing two subsequent charges of $49.99 over two months. A July 4 reviewer similarly reported monthly charges of $49.99 following a suspected TDAC purchase.[^30]
+
+The June and July reviewers reported referring the disputed transactions to their banks for investigation.
+
+These complaints are particularly relevant because the payment-support portal explicitly acknowledges processing both travel documentation payments and recurring OneClubVIP membership charges.[^25]
+
+The recurring transaction amounts and similarities across customer complaints reinforce concerns about subscription disclosure and payment authorization within the associated commercial network. However, these reports do not independently establish which application websites initiated the transactions or whether the customers knowingly accepted subscription conditions.
+
 [^1]: `https://thailandcard2026.com/terms-of-use`
 [^2]: https://find-and-update.company-information.service.gov.uk/company/16399357
 [^3]: https://find-and-update.company-information.service.gov.uk/company/16399357/filing-history
@@ -163,3 +173,4 @@ The shared customer support infrastructure and similarities between the reported
 [^27]: `https://growthsuites.com/`
 [^28]: https://www.trustpilot.com/review/arrivalcardonline.com
 [^29]: `https://growthsuites.com/terms/`
+[^30]: https://www.trustpilot.com/review/travelgroupjspay.com
