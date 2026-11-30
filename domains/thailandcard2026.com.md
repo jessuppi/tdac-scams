@@ -6,23 +6,27 @@ Part of the [Thailand TDAC Scam Tracker](https://github.com/jessuppi/tdac-scams)
 
 ## Misleading Fees
 
+### Processing Fees and Premium Tiers
+
 Thailandcard2026.com charges travelers $59.99 for standard TDAC processing, $79.99 for expedited processing within four hours, and $109.99 for premium processing within one hour. These charges apply individually to each traveler, including members of the same family or travel group.[^16]
+
+The website also provides no independently verifiable evidence that purchasing expedited assistance accelerates government processing. Thailand's official TDAC system provides free registration and supports group submissions of up to ten travelers.[^10][^17]
+
+### Pricing Transparency
 
 An earlier indexed version of the website's homepage did not publish these prices, while a more recently indexed version displays all three pricing tiers. Pricing information also appears within the application form, following fields requesting sensitive passport, personal, and travel information.[^9][^16]
 
 Although the application form acknowledges that official TDAC registration is free, its pricing section describes the base charge as the cost of the document rather than the cost of optional administrative assistance. This inconsistent terminology could create confusion about whether payment is required to obtain the arrival card.[^16]
 
-The website also provides no independently verifiable evidence that purchasing expedited assistance accelerates government processing. Thailand's official TDAC system provides free registration and supports group submissions of up to ten travelers.[^10][^17]
-
-These practices raise concerns about pricing transparency and the perceived benefits of purchasing premium processing, although charging for optional administrative assistance alone does not establish fraud.
+### Additional Commercial Services
 
 Thailandcard2026.com's TDAC application form also promotes an additional mobile internet service, advertising unlimited data, high-speed connectivity, and instant eSIM activation for an additional $4 one-time fee. However, the offer includes a selector for the number of days spent in Thailand without clearly explaining how the selected duration affects the total price.[^16]
 
 The application form does not identify the telecommunications provider, applicable fair-use restrictions, or detailed service conditions. Furthermore, the website's Terms of Use and Refund Policy focus on TDAC assistance without specifically addressing the additional mobile internet service.[^1][^15][^16]
 
-Promoting unrelated commercial products within an immigration registration form raises additional concerns about pricing transparency, informed purchasing decisions, and the distinction between mandatory immigration requirements and optional travel services.
-
 The available evidence does not establish that the eSIM service is automatically selected, incorrectly billed, or otherwise fraudulent.
+
+These commercial practices raise concerns about pricing transparency, informed purchasing decisions, and the distinction between mandatory immigration registration and optional travel services. Although charging for administrative assistance or additional travel products does not itself establish fraud, the available disclosures provide limited clarity about the benefits of premium processing and the contractual conditions governing supplementary purchases.
 
 ## Deceptive Promotion
 
