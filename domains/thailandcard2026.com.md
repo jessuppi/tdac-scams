@@ -116,6 +116,16 @@ The UK's Information Commissioner's Office (ICO) identifies international data t
 
 These omissions make it difficult for travelers to assess how their personal information may be processed or shared beyond the immediate immigration registration service. However, the available evidence does not establish that passport information is shared with advertising networks or that tracking technologies operate without valid consent.
 
+Thailandcard2026.com's Privacy Policy identifies Group Travel JS LTD as its data controller and permits information sharing with external customer support and payment processing providers without specifically identifying GrowthSuites LLC.[^12]
+
+However, the associated customer support portal at `travelgroupjs.com` identifies GrowthSuites LLC and provides a contact form that requests personal information, including an optional passport number and application reference number.[^25]
+
+GrowthSuites LLC's October 2026 Privacy Policy explicitly limits its scope to its corporate website, distinguishing it from privacy notices governing individual customer-facing services.[^35]
+
+These disclosures leave uncertainty about the respective data protection responsibilities of the UK and US companies, particularly when travelers submit sensitive identity information while seeking refunds, application assistance, or subscription cancellations.
+
+The available evidence does not establish whether the companies act as independent data controllers, joint controllers, or data processors on behalf of one another.
+
 ## Billing or Service Issues
 
 Multiple Trustpilot reviews published between March and July 2026 allege that thailandcard2026.com imposed additional charges following customers' initial TDAC purchases.[^13]
@@ -196,3 +206,4 @@ These first-party disclosures corroborate the existence, pricing, and recurring 
 [^32]: `https://growthsuites.com/recognize-this-charge`
 [^33]: `https://growthsuites.com/refunds/`
 [^34]: `https://growthsuites.com/company/`
+[^35]: `https://growthsuites.com/privacy/`
