@@ -8,7 +8,7 @@ Part of the [Thailand TDAC Scam Tracker](https://github.com/jessuppi/tdac-scams)
 
 Thailandcard2026.com charges travelers $59.99 for standard TDAC processing, $79.99 for expedited processing within four hours, and $109.99 for premium processing within one hour. These charges apply individually to each traveler, including members of the same family or travel group.[^16]
 
-The website's homepage does not publish these prices. Instead, pricing information appears within the application form, following fields requesting sensitive passport, personal, and travel information.[^9][^16]
+An earlier indexed version of the website's homepage did not publish these prices, while a more recently indexed version displays all three pricing tiers. Pricing information also appears within the application form, following fields requesting sensitive passport, personal, and travel information.[^9][^16]
 
 Although the application form acknowledges that official TDAC registration is free, its pricing section describes the base charge as the cost of the document rather than the cost of optional administrative assistance. This inconsistent terminology could create confusion about whether payment is required to obtain the arrival card.[^16]
 
@@ -35,6 +35,12 @@ Group Travel JS LTD was incorporated on April 22, 2025, under company number 163
 Companies House initiated compulsory strike-off proceedings against the company on August 18, 2026, before discontinuing those proceedings on October 8, 2026. A second compulsory strike-off notice was issued on November 17, 2026. The company remains registered as active but is subject to an active proposal to strike off.[^3]
 
 These discrepancies raise concerns about the accuracy of the website's corporate disclosures and the identity of the entity responsible for customer payments and sensitive passport information. However, the available evidence does not establish criminal wrongdoing or unauthorized use of the company's identity.
+
+A separately branded commercial TDAC website, `enterthailandonline.com`, publishes Terms of Use and a Privacy Policy dated January 2026 that explicitly identify `thailandcard2026.com` as the website operated by Group Travel JS LTD. Its footer also identifies Group Travel JS LTD as the copyright holder.[^18]
+
+The two websites publish substantially different refund conditions. Enterthailandonline.com excludes refunds for applications that have already been processed and submitted, while thailandcard2026.com provides for potential refunds following official rejection under certain circumstances.[^15][^18]
+
+These overlapping corporate disclosures and differing contractual conditions raise questions about the consistency of the operator's commercial practices and which policies govern individual customer transactions. The available evidence indicates a connection between the two websites but does not independently establish shared payment infrastructure or centralized application processing.
 
 ## Misleading Claims
 
@@ -89,3 +95,4 @@ These repeated complaints raise concerns about payment authorization, billing tr
 [^15]: `https://thailandcard2026.com/refund-policy`
 [^16]: `https://thailandcard2026.com/application/01a22228-4bb1-7289-ad84-2262bd8fae3f`
 [^17]: https://www.mots.go.th/mots_en/news/3764
+[^18]: `https://enterthailandonline.com/`
