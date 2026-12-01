@@ -66,6 +66,12 @@ These historical corporate records raise questions about the registration status
 
 However, the available evidence does not establish whether these websites refer to the historical company or a separately registered entity using the same legal name. Their connection to the historical registration remains unverified.
 
+Notably, the more recently indexed version of thailandcard2026.com's Google Compliance Disclaimer retains the heading "All Visas · Legal" despite replacing All Visas Pty Ltd with Group Travel JS LTD in its corporate disclosures.[^38]
+
+Further commercial similarities appear on `easytdac.com`, which identifies All Visas Pty Ltd as its operator while advertising identical TDAC processing prices of $59.99, $79.99, and $109.99, with corresponding processing targets of 24 hours, four hours, and one hour. Both websites also display an identical sequence of countries within their nationality selection sections.[^9][^44]
+
+The residual All Visas branding, identical pricing structures, and matching nationality lists provide additional indications of shared website templates or commercial resources. However, these similarities do not independently establish common ownership, a formal corporate transfer, or shared payment processing systems.
+
 ### Associated TDAC Websites
 
 A separately branded commercial TDAC website, `enterthailandonline.com`, publishes Terms of Use and a Privacy Policy dated January 2026 that explicitly identify `thailandcard2026.com` as the website operated by Group Travel JS LTD. Its footer also identifies Group Travel JS LTD as the copyright holder.[^18]
@@ -267,3 +273,4 @@ Taken together, the shared customer support infrastructure, published membership
 [^41]: `https://easytdac.com/about-us`
 [^42]: https://abr.business.gov.au/ABN/View?abn=48093773703
 [^43]: https://download.asic.gov.au/media/4984186/asic80_09.pdf#page=36
+[^44]: `https://easytdac.com/`
