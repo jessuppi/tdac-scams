@@ -58,6 +58,14 @@ These overlapping corporate disclosures suggest possible changes in declared own
 
 However, the circumstances surrounding the change in declared operator, the actual corporate relationship between these entities, and responsibility for historical customer transactions remain unverified.
 
+Australian government records identify an entity named All Visas Pty Limited, registered under Australian Company Number (ACN) 093 773 703 and Australian Business Number (ABN) 48 093 773 703. Its ABN was cancelled on June 5, 2014, more than a decade before Thailand introduced its digital arrival card system.[^42]
+
+Furthermore, the Australian Securities and Investments Commission (ASIC) included this company in a proposed deregistration notice published on October 6, 2009, under section 601AB(3) of the Corporations Act 2001.[^43]
+
+These historical corporate records raise questions about the registration status and legal identity of the Australian operator previously identified in thailandcard2026.com's compliance disclosures and currently identified by several associated travel assistance websites.
+
+However, the available evidence does not establish whether these websites refer to the historical company or a separately registered entity using the same legal name. Their connection to the historical registration remains unverified.
+
 ### Associated TDAC Websites
 
 A separately branded commercial TDAC website, `enterthailandonline.com`, publishes Terms of Use and a Privacy Policy dated January 2026 that explicitly identify `thailandcard2026.com` as the website operated by Group Travel JS LTD. Its footer also identifies Group Travel JS LTD as the copyright holder.[^18]
@@ -257,3 +265,5 @@ Taken together, the shared customer support infrastructure, published membership
 [^39]: `https://allivisas.com/about-us`
 [^40]: `https://tdacth.com/google-compliance-disclaimer`
 [^41]: `https://easytdac.com/about-us`
+[^42]: https://abr.business.gov.au/ABN/View?abn=48093773703
+[^43]: https://download.asic.gov.au/media/4984186/asic80_09.pdf#page=36
