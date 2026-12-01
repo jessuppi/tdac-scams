@@ -68,27 +68,17 @@ The specific circumstances prompting the registrar's intervention, any subsequen
 
 ### All Visas Corporate Identity
 
-Different indexed versions of thailandcard2026.com's Google Compliance Disclaimer identify different corporate entities as responsible for its commercial TDAC services. An earlier indexed version identifies Australia's All Visas Pty Ltd, while another identifies the UK's Group Travel JS LTD.[^38]
+Different indexed versions of thailandcard2026.com's Google Compliance Disclaimer identify different corporate operators. An earlier version identifies Australia's All Visas Pty Ltd, while a subsequent version identifies the UK's Group Travel JS LTD but retains the heading "All Visas · Legal".[^38]
 
-All Visas Pty Ltd is also identified as the operator of several separately branded travel assistance websites, including `allivisas.com`, `tdacth.com`, and `easytdac.com`. The latter two specifically offer commercial Thailand Digital Arrival Card assistance.[^39][^40][^41]
+All Visas Pty Ltd is also identified as the operator of several separately branded travel assistance websites, including `allivisas.com`, `tdacth.com`, and `easytdac.com`. The latter two specifically offer commercial TDAC assistance.[^39][^40][^41]
 
-These overlapping corporate disclosures suggest possible changes in declared ownership, shared website templates, or broader commercial relationships between multiple arrival card services.
+Australian government records identify an entity named All Visas Pty Limited, registered under Australian Company Number (ACN) 093 773 703 and Australian Business Number (ABN) 48 093 773 703. The Australian Securities and Investments Commission (ASIC) included this company in a proposed deregistration notice on October 6, 2009, under section 601AB(3) of the Corporations Act 2001. Its ABN was subsequently cancelled on June 5, 2014, more than a decade before Thailand introduced the TDAC system.[^42][^43]
 
-However, the circumstances surrounding the change in declared operator, the actual corporate relationship between these entities, and responsibility for historical customer transactions remain unverified.
+Further commercial similarities appear on `easytdac.com`, which advertises identical TDAC processing prices of $59.99, $79.99, and $109.99, with corresponding processing targets of 24 hours, four hours, and one hour. Both websites also display an identical sequence of countries within their nationality selection sections.[^9][^44]
 
-Australian government records identify an entity named All Visas Pty Limited, registered under Australian Company Number (ACN) 093 773 703 and Australian Business Number (ABN) 48 093 773 703. Its ABN was cancelled on June 5, 2014, more than a decade before Thailand introduced its digital arrival card system.[^42]
+The overlapping corporate disclosures, residual branding, identical pricing structures, and matching nationality lists suggest shared website templates, commercial resources, or changes in declared operational responsibilities.
 
-Furthermore, the Australian Securities and Investments Commission (ASIC) included this company in a proposed deregistration notice published on October 6, 2009, under section 601AB(3) of the Corporations Act 2001.[^43]
-
-These historical corporate records raise questions about the registration status and legal identity of the Australian operator previously identified in thailandcard2026.com's compliance disclosures and currently identified by several associated travel assistance websites.
-
-However, the available evidence does not establish whether these websites refer to the historical company or a separately registered entity using the same legal name. Their connection to the historical registration remains unverified.
-
-Notably, the more recently indexed version of thailandcard2026.com's Google Compliance Disclaimer retains the heading "All Visas · Legal" despite replacing All Visas Pty Ltd with Group Travel JS LTD in its corporate disclosures.[^38]
-
-Further commercial similarities appear on `easytdac.com`, which identifies All Visas Pty Ltd as its operator while advertising identical TDAC processing prices of $59.99, $79.99, and $109.99, with corresponding processing targets of 24 hours, four hours, and one hour. Both websites also display an identical sequence of countries within their nationality selection sections.[^9][^44]
-
-The residual All Visas branding, identical pricing structures, and matching nationality lists provide additional indications of shared website templates or commercial resources. However, these similarities do not independently establish common ownership, a formal corporate transfer, or shared payment processing systems.
+However, the relationship between the websites and the historical Australian corporate registration remains unverified, as do the circumstances surrounding the change in declared operator, common ownership, payment infrastructure, and responsibility for historical customer transactions.
 
 ### Associated TDAC Websites
 
