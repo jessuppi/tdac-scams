@@ -44,21 +44,26 @@
 - Review existing investigations and repository documentation before proposing changes.
 - Prioritize substantive findings over minor wording changes.
 - Investigate relevant corporate relationships, associated domains, and shared commercial infrastructure.
-- Check whether newly discovered domains are already documented in the repository.
 - Propose separate investigations for relevant commercial TDAC websites when sufficient evidence is available.
-- Cross-reference related investigations where documented commercial or corporate relationships exist.
-- Avoid transferring findings or classifications between associated domains without domain-specific evidence.
 - Consolidate overlapping findings into appropriate subsections.
 - Preserve historical findings while distinguishing subsequent developments.
 - Correct outdated or inaccurate statements when contradictory evidence becomes available.
 - Maintain consistent investigation categories and formatting across domain files.
 - Update comparison table indicators only when documented findings justify a change in classification.
-- Preserve existing investigations when domains expire, become inactive, or change ownership.
-- Document material changes in domain activity, redirects, branding, and declared operators.
-- Distinguish historical commercial activity from the domain's current use.
-- Do not attribute a previous operator's conduct to a subsequent operator without supporting evidence.
 - Update investigation dates when substantive findings are added or revised.
 - Identify unresolved questions that warrant further research.
+
+## Domain Management
+
+- Check whether newly discovered domains are already documented before proposing additions.
+- Maintain one investigation file per domain.
+- Preserve existing domain filenames and internal reference links.
+- Cross-reference related investigations where documented commercial or corporate relationships exist.
+- Require domain-specific evidence before assigning investigative classifications.
+- Preserve investigations when domains expire, become inactive, or change ownership.
+- Document material changes in domain activity, redirects, branding, and declared operators.
+- Distinguish historical commercial activity from current operations.
+- Do not attribute a previous operator's conduct to a subsequent operator without supporting evidence.
 
 ## Publication Review
 
