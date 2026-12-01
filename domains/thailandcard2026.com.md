@@ -1,6 +1,6 @@
 # thailandcard2026.com
 
-Last updated: November 30, 2026
+Last updated: December 1, 2026
 
 Part of the [Thailand TDAC Scam Tracker](https://github.com/jessuppi/tdac-scams).
 
@@ -230,6 +230,20 @@ These disclosures leave uncertainty about the respective data protection respons
 
 The available evidence does not establish whether the companies act as independent data controllers, joint controllers, or data processors on behalf of one another.
 
+### Data Protection Rights and Legal Basis
+
+Thailandcard2026.com's Privacy Policy acknowledges customers' rights to access, correct, and request deletion of personal information, restrict processing, withdraw consent, and lodge complaints with a relevant supervisory authority.[^12]
+
+However, despite identifying a UK-registered data controller, the policy does not specifically identify the Information Commissioner's Office (ICO) as a supervisory authority or provide guidance on escalating unresolved data protection complaints.
+
+The policy also describes various purposes for collecting and processing personal information without clearly distinguishing the applicable legal bases for each processing activity, including commercial application assistance, fraud prevention, service improvement, and internal record-keeping.[^12]
+
+These omissions are particularly significant given the sensitive identity information collected, the involvement of multiple corporate entities, and the compulsory strike-off proceedings affecting the declared data controller.
+
+Official ICO guidance confirms that individuals may request deletion of personal information under certain circumstances, although this right is not absolute.[^53]
+
+The available evidence does not establish whether the operator has refused legitimate data protection requests or failed to comply with applicable statutory obligations.
+
 Collectively, these disclosures provide insufficient clarity about the retention, international transfer, and corporate handling of sensitive traveler information. The involvement of multiple corporate entities and the compulsory strike-off proceedings affecting the declared UK operator create additional uncertainty regarding accountability and the continued protection of customer data. However, the available evidence does not establish unauthorized data transfers, improper retention, unlawful tracking, or actual misuse of personal information.
 
 ## Billing or Service Issues
@@ -342,3 +356,4 @@ Taken together, the shared customer support infrastructure, published membership
 [^50]: `https://thailandcard2026.com/about-us`
 [^51]: https://find-and-update.company-information.service.gov.uk/company/16399357/officers
 [^52]: https://find-and-update.company-information.service.gov.uk/company/16399357/persons-with-significant-control
+[^53]: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-erasure/
