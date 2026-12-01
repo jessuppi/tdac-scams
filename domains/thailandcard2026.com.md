@@ -50,27 +50,21 @@ The available evidence does not establish that its personnel lack professional q
 
 ### Declared Corporate Operator
 
-Thailandcard2026.com identifies Group Travel JS LTD as its operator. However, the company's registered office information published in the website's Terms of Use contradicts official Companies House records, despite the terms being dated more than two months after the registered office was changed.[^1][^2][^3]
+Thailandcard2026.com identifies Group Travel JS LTD as its operator. The company was incorporated on April 22, 2025, under company number 16399357, with registered business activities concerning advertising and media representation rather than immigration or travel assistance.[^1][^2]
 
-Group Travel JS LTD was incorporated on April 22, 2025, under company number 16399357. Its registered business activities concern advertising and media representation services rather than immigration or travel assistance.[^2]
+Companies House records identify the same individual as the company's sole director, company secretary, and person with significant control since incorporation. The declared controlling interests include at least 75% of its shares and voting rights, together with the authority to appoint or remove directors.[^51][^52]
 
-Companies House initiated compulsory strike-off proceedings against the company on August 18, 2026, before discontinuing those proceedings on October 8, 2026. A second compulsory strike-off notice was issued on November 17, 2026. The company remains registered as active but is subject to an active proposal to strike off.[^3]
+On June 30, 2026, the registrar transferred the company's registered office to its default registration facility. This intervention also encompassed its director, secretary, and controlling shareholder correspondence registrations.[^3]
 
-These discrepancies raise concerns about the accuracy of the website's corporate disclosures and the identity of the entity responsible for customer payments and sensitive passport information. However, the available evidence does not establish criminal wrongdoing or unauthorized use of the company's identity.
+Official Companies House guidance explains that such intervention may occur when a company's registered office fails to satisfy statutory requirements. Subject to applicable appeal procedures, affected companies generally have 28 days to establish an appropriate registered office before further regulatory action may follow.[^45]
 
-The June 30, 2026, registered office change involving Group Travel JS LTD was not an ordinary corporate relocation. Companies House records identify the change as a registrar-directed transfer to its default registration facility.[^3]
+Companies House initiated compulsory strike-off proceedings on August 18, 2026, before discontinuing those proceedings on October 8, 2026. A second compulsory strike-off notice was issued on November 17, 2026. As of December 1, 2026, the company remained registered as active but subject to an active proposal to strike off.[^3]
 
-Official Companies House guidance explains that this intervention may occur when a company's registered office fails to satisfy statutory requirements. Subject to applicable appeal procedures, affected companies generally have 28 days to establish an appropriate registered office before further regulatory action may follow.[^45]
+Despite these regulatory developments, the website's Terms of Use continued to publish registered office information inconsistent with official corporate records, even though the terms were dated more than two months after the registrar's intervention.[^1][^2][^3]
 
-The continued use of outdated corporate information in the website's legal disclosures, combined with the subsequent compulsory strike-off proceedings, raises additional concerns about corporate accountability and regulatory compliance.
+These findings raise concerns about the accuracy of the website's corporate disclosures, regulatory compliance, and accountability for customer payments and sensitive traveler information.
 
-The available evidence does not establish the specific circumstances that prompted the registrar's intervention or whether the company has contested its decision.
-
-Companies House records identify the same individual as Group Travel JS LTD's sole director, company secretary, and person with significant control since its incorporation on April 22, 2025. The declared controlling interests include at least 75% of the company's shares and voting rights, together with the authority to appoint or remove directors.[^51][^52]
-
-The registrar's intervention on June 30, 2026, extended beyond the company's registered office, encompassing its director, secretary, and controlling shareholder correspondence registrations.[^3]
-
-These official records establish the company's declared management structure and concentration of corporate control during the period covered by the documented TDAC customer complaints and compulsory strike-off proceedings. However, responsibility for individual transactions, website operations, and the commercial arrangements with GrowthSuites LLC remains unverified.
+The specific circumstances prompting the registrar's intervention, any subsequent appeals, and the allocation of operational responsibilities remain unverified. The available evidence does not independently establish criminal wrongdoing or unauthorized use of the company's identity.
 
 ### All Visas Corporate Identity
 
