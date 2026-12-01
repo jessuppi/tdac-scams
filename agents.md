@@ -18,8 +18,11 @@
 - Prefer original sources over secondary reporting.
 - Format investigated commercial website URLs as unclickable inline code.
 - Preserve clickable links to official government records and independent reference sources.
-- Distinguish current website content from historical or archived versions.
-- Attribute customer complaints without presenting their allegations as independently verified facts.
+- Distinguish live website content from cached, indexed, or archived versions.
+- Record relevant publication, filing, and observation dates where available.
+- Do not present search result excerpts as independently verified page contents.
+- Preserve historical references when websites change or disappear.
+- Apply anonymity requirements to quotations, citation labels, and other published material.
 - Never fabricate citations, source contents, or verification results.
 - Reuse existing references where appropriate and avoid duplicate footnotes.
 
