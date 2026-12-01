@@ -30,6 +30,17 @@
 - Reassess existing findings when credible contradictory evidence emerges.
 - Acknowledge material uncertainties without unnecessarily repeating disclaimers.
 
+## Investigation Workflow
+
+- Review existing domain investigations before proposing additions or revisions.
+- Prioritize substantive new findings over minor wording changes.
+- Research relevant corporate relationships and associated commercial websites where supported by evidence.
+- Consolidate overlapping findings as investigations expand.
+- Maintain consistency between domain investigations and the repository's comparison table.
+- Update comparison table indicators only when documented findings justify a change in classification.
+- Update investigation dates when substantive findings are added or revised.
+- Present proposed changes for approval before editing.
+
 ## Repository Changes
 
 - Obtain approval before making changes.
