@@ -213,6 +213,8 @@ Travelers disputing payments should retain their receipts, application confirmat
 
 The documented complaints raise concerns regarding pricing consistency, customer support, and refund procedures, but do not independently establish unauthorized transactions or systematic service failures.
 
+## References
+
 [^1]: https://www.reddit.com/r/Thailand/comments/1l65pwy/warning_tdacinth_now_agentscoth_charges_8_for_tdac/
 [^2]: https://www.nationthailand.com/pr-news/40052186
 [^3]: https://www.mots.go.th/mots_en/news/3764
