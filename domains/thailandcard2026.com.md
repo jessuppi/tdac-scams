@@ -50,6 +50,14 @@ Companies House initiated compulsory strike-off proceedings against the company 
 
 These discrepancies raise concerns about the accuracy of the website's corporate disclosures and the identity of the entity responsible for customer payments and sensitive passport information. However, the available evidence does not establish criminal wrongdoing or unauthorized use of the company's identity.
 
+Different indexed versions of thailandcard2026.com's Google Compliance Disclaimer identify different corporate entities as responsible for its commercial TDAC services. An earlier indexed version identifies Australia's All Visas Pty Ltd, while another identifies the UK's Group Travel JS LTD.[^38]
+
+All Visas Pty Ltd is also identified as the operator of several separately branded travel assistance websites, including `allivisas.com`, `tdacth.com`, and `easytdac.com`. The latter two specifically offer commercial Thailand Digital Arrival Card assistance.[^39][^40][^41]
+
+These overlapping corporate disclosures suggest possible changes in declared ownership, shared website templates, or broader commercial relationships between multiple arrival card services.
+
+However, the circumstances surrounding the change in declared operator, the actual corporate relationship between these entities, and responsibility for historical customer transactions remain unverified.
+
 ### Associated TDAC Websites
 
 A separately branded commercial TDAC website, `enterthailandonline.com`, publishes Terms of Use and a Privacy Policy dated January 2026 that explicitly identify `thailandcard2026.com` as the website operated by Group Travel JS LTD. Its footer also identifies Group Travel JS LTD as the copyright holder.[^18]
@@ -245,3 +253,7 @@ Taken together, the shared customer support infrastructure, published membership
 [^35]: `https://growthsuites.com/privacy/`
 [^36]: `https://thailandarrivaldigitalcard.com/legal-disclosure`
 [^37]: `https://thailandarrivaldigitalcard.com/terms-of-use`
+[^38]: `https://thailandcard2026.com/google-compliance-disclaimer`
+[^39]: `https://allivisas.com/about-us`
+[^40]: `https://tdacth.com/google-compliance-disclaimer`
+[^41]: `https://easytdac.com/about-us`
