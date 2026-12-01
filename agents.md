@@ -42,13 +42,15 @@
 - Maintain consistency between domain investigations and the repository's comparison table.
 - Update comparison table indicators only when documented findings justify a change in classification.
 - Update investigation dates when substantive findings are added or revised.
-- Present proposed changes for approval before editing.
 
 ## Repository Changes
 
 - Obtain approval before making changes.
 - Follow existing documentation, formatting, and citation conventions.
-- Commit directly to the default branch, with exactly one file per commit.
-- Do not use branches, pull requests, or automation to apply changes.
-- Avoid unrelated edits.
-- Verify and report every commit, including its SHA, message, and file path.
+- Commit directly to the default branch using normal file-level operations.
+- Create exactly one commit per edited file, grouping all approved changes to that file.
+- Do not use branches, pull requests, workflows, or automation to apply repository changes.
+- Do not amend, squash, or rewrite commit history.
+- Avoid unrelated edits, formatting changes, and unnecessary refactoring.
+- Verify that each commit modifies exactly one file.
+- Report every commit separately, including its full SHA, message, and file path.
