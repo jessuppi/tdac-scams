@@ -35,7 +35,29 @@ Although advance scheduling may provide convenience, the prominence of the free-
 
 ## Deceptive Promotion
 
-The website advertises "TDAC Cost: FREE" and "Instant Approval" while displaying live traveler activity and more than 1,400 comments. Its "TDAC Scam Alert" page also lists 29 other websites as scams or untrusted, explicitly labeling `tdac.info` a "CONFIRMED SCAM." Meanwhile, the same page places its own fee-charging service alongside Thailand's official government portal under "Trusted TDAC Submission Options." Because these rankings are published by the operator promoting its own service, they may create a misleading impression of independent endorsement and established authority, encouraging travelers to trust its recommendations without independent verification.
+### Commercial Website Rankings
+
+The operator publishes a TDAC scam warning page classifying 29 competing websites as scams or untrusted operators. Several competitors, including `tdac.info` and `thailandarrivalcard2025.com`, are explicitly labeled as confirmed scams. Meanwhile, the operator places its own commercial service alongside Thailand's official government portal as a trusted submission option.[^6]
+
+The comparison presents the operator's platform as superior to the government website across numerous features, including language availability, application editing, group submissions, reliability, customer support, and additional travel services. However, the page does not provide an independent assessment methodology substantiating these comparative ratings.
+
+The operator's financial interest in attracting travelers to its own platform creates a conflict of interest when evaluating competing commercial services. The warning page therefore functions as both consumer guidance and commercial promotion.
+
+A Reddit discussion in 2026 specifically criticized this presentation for potentially misleading travelers searching for information about fraudulent TDAC websites.[^7]
+
+### Promotional Media Coverage
+
+A July 6, 2025 promotional article published by The Nation presented the AGENTS platform as a more flexible and reliable alternative to Thailand's official registration system. The article reported the company's claim that more than 99% of applications were successfully completed without charge during a temporary government website outage on May 7, 2025. No independent performance audit was cited to substantiate this figure.[^2]
+
+Although published by an established news organization, the article appeared in its promotional news section rather than as independent investigative reporting.
+
+### Social Proof and Commercial Services
+
+As of December 1, 2026, the submission website displays live traveler activity and more than 1,500 comments alongside its free-registration and instant-approval messaging.[^4]
+
+The platform additionally promotes eSIM purchases, insurance, airport assistance, and other travel services. These offerings provide further commercial opportunities beyond the early-submission fee.
+
+Together, the operator's competitor classifications, promotional media coverage, activity indicators, and comparative performance claims may create an impression of independently established authority and reliability that exceeds the available supporting evidence.
 
 ## Hidden Disclosures
 
@@ -78,3 +100,5 @@ Public complaints about this TDAC submission service describe payment demands, u
 [^3]: https://www.mots.go.th/mots_en/news/3764
 [^4]: `https://tdac.in.th/` — redirects to `https://tdac.agents.co.th/`.
 [^5]: https://tdac.immigration.go.th/manual/en/faq.html
+[^6]: `https://tdac.agents.co.th/scam`
+[^7]: https://www.reddit.com/r/ThailandTourism/comments/1sd9347/misleading_tdac_scam_alert_on_tdacagentscoth/
