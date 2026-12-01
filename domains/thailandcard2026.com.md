@@ -96,6 +96,14 @@ Notably, the advertised TDAC service fee matches OneClubVIP's monthly membership
 
 The available evidence does not establish whether thailandarrivaldigitalcard.com and thailandcard2026.com share application processing systems, customer databases, or payment infrastructure.
 
+Another commercial TDAC website, `thailanddigitalarrivalcardweb.com`, explicitly identifies GrowthSuites LLC as its owner and operator. The website advertises processing fees ranging from $50 to $70 and claims more than 30,000 successful TDAC registrations without providing independently verifiable supporting statistics.[^48]
+
+Its homepage repeatedly conflates TDAC registration with tourist visa services, despite acknowledging elsewhere that the arrival card does not replace a visa. Its frequently asked questions also incorrectly identify 2024 as the year Thailand introduced the TDAC system, which officially commenced on May 1, 2025.[^48][^49]
+
+These findings further document the involvement of GrowthSuites LLC in multiple separately branded Thai arrival card services and demonstrate inconsistencies in the immigration guidance published across its declared commercial operations.
+
+However, the available evidence does not establish whether these websites share customer databases, application processing systems, or payment infrastructure.
+
 ### Payment and Subscription Infrastructure
 
 Thailandcard2026.com directs customers to a support email using the `travelgroupjs.com` domain. However, that domain operates a payment assistance portal identifying GrowthSuites LLC, rather than Group Travel JS LTD, as its responsible corporate entity.[^1][^25][^26]
@@ -303,3 +311,5 @@ Taken together, the shared customer support infrastructure, published membership
 [^45]: https://www.gov.uk/government/publications/company-registrars-rules-and-powers/company-registrars-rules-and-powers
 [^46]: `https://arrivalcardonline.com/terms-of-use`
 [^47]: `https://arrivalcardonline.com/privacy-policy`
+[^48]: `https://thailanddigitalarrivalcardweb.com/`
+[^49]: https://www.thailand.go.th/issue-focus-detail/thailand-digital-arrival-card-tdac-to-start-on-1-may-2025?hl=en
