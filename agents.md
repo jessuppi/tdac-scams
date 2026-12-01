@@ -65,6 +65,17 @@
 - Distinguish historical commercial activity from current operations.
 - Do not attribute a previous operator's conduct to a subsequent operator without supporting evidence.
 
+## Writing and Formatting Standards
+
+- Use clear, professional, and evidence-based language.
+- Avoid sensationalist wording, rhetorical questions, and unnecessary editorial commentary.
+- Organize findings under the established investigative categories.
+- Use descriptive subsections to organize substantial findings.
+- Present related developments chronologically where appropriate.
+- Use consistent corporate names, domain names, dates, currencies, and terminology.
+- Prefer concise paragraphs over repetitive summaries or excessive disclaimers.
+- Preserve existing Markdown and footnote conventions.
+
 ## Publication Review
 
 - Check revised content for factual consistency and compliance with anonymity requirements.
