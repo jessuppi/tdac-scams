@@ -53,6 +53,10 @@
 - Correct outdated or inaccurate statements when contradictory evidence becomes available.
 - Maintain consistent investigation categories and formatting across domain files.
 - Update comparison table indicators only when documented findings justify a change in classification.
+- Preserve existing investigations when domains expire, become inactive, or change ownership.
+- Document material changes in domain activity, redirects, branding, and declared operators.
+- Distinguish historical commercial activity from the domain's current use.
+- Do not attribute a previous operator's conduct to a subsequent operator without supporting evidence.
 - Update investigation dates when substantive findings are added or revised.
 - Identify unresolved questions that warrant further research.
 
