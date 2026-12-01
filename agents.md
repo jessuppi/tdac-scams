@@ -20,7 +20,7 @@
 - Preserve clickable links to official government records and independent reference sources.
 - Distinguish live website content from cached, indexed, or archived versions.
 - Record relevant publication, filing, and observation dates where available.
-- Do not present search result excerpts as independently verified page contents.
+- Distinguish directly verified sources from search result excerpts and inaccessible source material.
 - Preserve historical references when websites change or disappear.
 - Apply anonymity requirements to quotations, citation labels, and other published material.
 - Never fabricate citations, source contents, or verification results.
@@ -46,8 +46,6 @@
 - Investigate relevant corporate relationships, associated domains, and shared commercial infrastructure.
 - Propose separate investigations for relevant commercial TDAC websites when sufficient evidence is available.
 - Consolidate overlapping findings into appropriate subsections.
-- Preserve historical findings while distinguishing subsequent developments.
-- Correct outdated or inaccurate statements when contradictory evidence becomes available.
 - Maintain consistent investigation categories and formatting across domain files.
 - Update comparison table indicators only when documented findings justify a change in classification.
 - Update investigation dates when substantive findings are added or revised.
@@ -81,9 +79,8 @@
 - Evaluate correction requests against relevant supporting evidence.
 - Correct factual inaccuracies regardless of whether they strengthen or weaken existing findings.
 - Document material improvements in pricing transparency, legal disclosures, and commercial practices.
-- Distinguish corrected commercial practices from historically documented conduct.
 - Reassess investigation classifications when new evidence materially changes previous conclusions.
-- Preserve accurate historical findings while clearly documenting subsequent developments.
+- Preserve accurate historical findings while clearly distinguishing subsequent corrections, improvements, and changes in commercial practices.
 
 ## Publication Review
 
@@ -96,11 +93,13 @@
 
 ## Repository Changes
 
-- Obtain approval before making changes.
+- Obtain approval before editing and limit changes to the approved scope.
 - Follow existing documentation, formatting, and citation conventions.
 - Commit directly to the default branch using normal file-level operations.
 - Create exactly one commit per edited file, grouping all approved changes to that file.
+- Stop and explain any dependencies that prevent changes from being committed safely as separate files.
 - Do not use branches, pull requests, workflows, or automation to apply repository changes.
+- Do not use low-level Git tree or blob operations to apply changes.
 - Do not amend, squash, or rewrite commit history.
 - Avoid unrelated edits, formatting changes, and unnecessary refactoring.
 - Verify that each commit modifies exactly one file.
