@@ -214,7 +214,11 @@ Thailandcard2026.com's Privacy Policy identifies Group Travel JS LTD as its data
 
 However, the associated customer support portal at `travelgroupjs.com` identifies GrowthSuites LLC and provides a contact form that requests personal information, including an optional passport number and application reference number.[^25]
 
-GrowthSuites LLC's October 2026 Privacy Policy explicitly limits its scope to its corporate website, distinguishing it from privacy notices governing individual customer-facing services.[^35]
+GrowthSuites LLC's Privacy Policy, dated October 26, 2026, expressly limits its scope to its corporate website, distinguishing it from privacy notices governing individual customer-facing services.[^35]
+
+The policy specifies that corporate inquiries are normally retained for up to 24 months following the last substantive contact, while security logs are generally retained for up to 90 days, subject to exceptions involving legal obligations, disputes, or security incidents.[^35]
+
+Although these provisions provide greater retention transparency for corporate website activities, they do not establish equivalent safeguards or retention periods for passport information, immigration applications, or customer records collected through associated TDAC services.
 
 These disclosures leave uncertainty about the respective data protection responsibilities of the UK and US companies, particularly when travelers submit sensitive identity information while seeking refunds, application assistance, or subscription cancellations.
 
