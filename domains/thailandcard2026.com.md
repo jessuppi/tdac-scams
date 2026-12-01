@@ -212,6 +212,14 @@ Its October 2026 refund and cancellation policy states that terminating a member
 
 GrowthSuites LLC's Terms and Conditions, updated October 29, 2026, state that recurring subscriptions require explicit customer consent and advance disclosure of renewal prices, billing intervals, and cancellation procedures.[^29]
 
+The publicly accessible thailandcard2026.com application form describes its TDAC processing charges and optional eSIM purchase but does not display recurring membership prices, automatic renewal conditions, trial periods, or OneClubVIP subscription disclosures. Its published Terms of Use similarly describe administrative assistance fees without specifically addressing recurring memberships.[^1][^24]
+
+By contrast, GrowthSuites LLC's Terms and Conditions expressly require customer consent to recurring charges, disclosure of renewal prices and billing intervals, and confirmation of subscription conditions by email.[^29]
+
+Given the previously documented customer complaints concerning unexpected recurring charges, this discrepancy warrants further scrutiny of the commercial service's historical checkout procedures and subscription authorization records.
+
+The publicly accessible application form was reviewed without completing a purchase. Consequently, the available evidence does not establish whether additional subscription disclosures appear during subsequent payment stages or whether historical checkout procedures differed from the currently accessible version.
+
 ### Related Payment Complaints
 
 Additional concerns arise from customer complaints involving `arrivalcardonline.com`, another commercial arrival card service using the `travelgroupjs.com` customer support domain.[^28]
