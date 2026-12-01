@@ -76,6 +76,15 @@
 - Prefer concise paragraphs over repetitive summaries or excessive disclaimers.
 - Preserve existing Markdown and footnote conventions.
 
+## Corrections and Reassessment
+
+- Evaluate correction requests against relevant supporting evidence.
+- Correct factual inaccuracies regardless of whether they strengthen or weaken existing findings.
+- Document material improvements in pricing transparency, legal disclosures, and commercial practices.
+- Distinguish corrected commercial practices from historically documented conduct.
+- Reassess investigation classifications when new evidence materially changes previous conclusions.
+- Preserve accurate historical findings while clearly documenting subsequent developments.
+
 ## Publication Review
 
 - Check revised content for factual consistency and compliance with anonymity requirements.
