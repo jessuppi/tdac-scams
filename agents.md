@@ -20,6 +20,16 @@
 - Never fabricate citations, source contents, or verification results.
 - Reuse existing references where appropriate and avoid duplicate footnotes.
 
+## Evidence Assessment
+
+- Distinguish confirmed corporate relationships from suspected associations.
+- Do not treat shared branding, website templates, pricing, or contact information alone as proof of common ownership.
+- Distinguish registered corporate ownership from operational control and individual involvement.
+- Evaluate customer complaints collectively while acknowledging their evidentiary limitations.
+- Do not classify commercial fees alone as evidence of fraud.
+- Reassess existing findings when credible contradictory evidence emerges.
+- Acknowledge material uncertainties without unnecessarily repeating disclaimers.
+
 ## Repository Changes
 
 - Obtain approval before making changes.
