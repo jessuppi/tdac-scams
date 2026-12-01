@@ -50,6 +50,14 @@ Companies House initiated compulsory strike-off proceedings against the company 
 
 These discrepancies raise concerns about the accuracy of the website's corporate disclosures and the identity of the entity responsible for customer payments and sensitive passport information. However, the available evidence does not establish criminal wrongdoing or unauthorized use of the company's identity.
 
+The June 30, 2026, registered office change involving Group Travel JS LTD was not an ordinary corporate relocation. Companies House records identify the change as a registrar-directed transfer to its default registration facility.[^3]
+
+Official Companies House guidance explains that this intervention may occur when a company's registered office fails to satisfy statutory requirements. Subject to applicable appeal procedures, affected companies generally have 28 days to establish an appropriate registered office before further regulatory action may follow.[^45]
+
+The continued use of outdated corporate information in the website's legal disclosures, combined with the subsequent compulsory strike-off proceedings, raises additional concerns about corporate accountability and regulatory compliance.
+
+The available evidence does not establish the specific circumstances that prompted the registrar's intervention or whether the company has contested its decision.
+
 Different indexed versions of thailandcard2026.com's Google Compliance Disclaimer identify different corporate entities as responsible for its commercial TDAC services. An earlier indexed version identifies Australia's All Visas Pty Ltd, while another identifies the UK's Group Travel JS LTD.[^38]
 
 All Visas Pty Ltd is also identified as the operator of several separately branded travel assistance websites, including `allivisas.com`, `tdacth.com`, and `easytdac.com`. The latter two specifically offer commercial Thailand Digital Arrival Card assistance.[^39][^40][^41]
@@ -282,3 +290,4 @@ Taken together, the shared customer support infrastructure, published membership
 [^42]: https://abr.business.gov.au/ABN/View?abn=48093773703
 [^43]: https://download.asic.gov.au/media/4984186/asic80_09.pdf#page=36
 [^44]: `https://easytdac.com/`
+[^45]: https://www.gov.uk/government/publications/company-registrars-rules-and-powers/company-registrars-rules-and-powers
