@@ -106,6 +106,16 @@ GrowthSuites LLC independently identifies itself as the company behind OneClubVI
 
 The available evidence does not establish whether the additional charges reported by thailandcard2026.com customers resulted from OneClubVIP subscriptions.
 
+The Terms of Use published by `arrivalcardonline.com` explicitly identify GrowthSuites LLC as the website's owner and operator, while assigning responsibility for advertising campaigns and digital marketing activities to Group Travel JS LTD.[^46]
+
+An earlier indexed version of the same Terms of Use identified Group Travel JS LTD as the website's operator. Additionally, an indexed version of its Privacy Policy continues to identify Group Travel JS LTD as responsible for collecting, processing, and sharing customer information.[^46][^47]
+
+These disclosures provide direct evidence of a declared commercial relationship between the two companies and suggest changes in their respective operational responsibilities.
+
+Although thailandcard2026.com's own Terms of Use continue to identify Group Travel JS LTD as its operator and data controller, they do not explain whether GrowthSuites LLC performs comparable operational functions for the Thai arrival card service.[^1]
+
+The precise contractual arrangements, historical changes in operational control, and responsibility for individual customer transactions remain unverified.
+
 ### Conflicting Corporate Jurisdictions
 
 Further inconsistencies appear in the corporate disclosures published by GrowthSuites LLC. The legal information page at `travelgroupjs.com` identifies Florida as the company's jurisdiction, whereas its corporate website identifies GrowthSuites LLC as a Delaware limited liability company formed on November 15, 2022.[^26][^34]
@@ -291,3 +301,5 @@ Taken together, the shared customer support infrastructure, published membership
 [^43]: https://download.asic.gov.au/media/4984186/asic80_09.pdf#page=36
 [^44]: `https://easytdac.com/`
 [^45]: https://www.gov.uk/government/publications/company-registrars-rules-and-powers/company-registrars-rules-and-powers
+[^46]: `https://arrivalcardonline.com/terms-of-use`
+[^47]: `https://arrivalcardonline.com/privacy-policy`
