@@ -72,6 +72,8 @@ The registrar's intervention on June 30, 2026, extended beyond the company's reg
 
 These official records establish the company's declared management and ownership structure during the period covered by the documented TDAC customer complaints and compulsory strike-off proceedings. However, they do not independently establish Brioso Márquez's involvement in individual transactions, website operations, or the commercial arrangements with GrowthSuites LLC.
 
+### All Visas Corporate Identity
+
 Different indexed versions of thailandcard2026.com's Google Compliance Disclaimer identify different corporate entities as responsible for its commercial TDAC services. An earlier indexed version identifies Australia's All Visas Pty Ltd, while another identifies the UK's Group Travel JS LTD.[^38]
 
 All Visas Pty Ltd is also identified as the operator of several separately branded travel assistance websites, including `allivisas.com`, `tdacth.com`, and `easytdac.com`. The latter two specifically offer commercial Thailand Digital Arrival Card assistance.[^39][^40][^41]
@@ -148,7 +150,17 @@ Furthermore, its corporate website directly advertises Thailand Digital Arrival 
 
 The available evidence does not establish whether GrowthSuites LLC maintains registrations in multiple US jurisdictions or whether its inconsistent disclosures reflect outdated corporate information.
 
-Collectively, these corporate disclosures document connections between multiple commercial arrival card websites, customer support infrastructure, and recurring membership services operating under different corporate identities. However, the precise ownership structure, contractual relationships, payment processing responsibilities, and division of operational control between Group Travel JS LTD and GrowthSuites LLC remain unverified. These uncertainties make it difficult for customers to determine which entity is ultimately responsible for their payments, immigration applications, and sensitive personal information.
+### Corporate Accountability
+
+The accumulated evidence identifies three corporate identities associated with overlapping commercial arrival card services:
+
+- **Group Travel JS LTD (United Kingdom):** The declared operator of thailandcard2026.com, subject to compulsory strike-off proceedings and registrar-directed changes to its corporate registrations.[^1][^3]
+- **GrowthSuites LLC (United States):** The declared operator of multiple commercial arrival card websites, payment support infrastructure, and recurring travel membership services. Its relationship with Group Travel JS LTD is explicitly acknowledged in the Terms of Use of arrivalcardonline.com.[^25][^27][^36][^46][^48]
+- **All Visas Pty Ltd (Australia):** A previously declared operator of thailandcard2026.com whose branding remains visible in its compliance disclosures and whose corporate identity appears across other commercial TDAC websites.[^38][^39][^40][^41]
+
+The overlapping legal disclosures, shared support channels, residual branding, and identical commercial offerings demonstrate a pattern of interconnected services operating under multiple declared corporate identities.
+
+Although certain commercial relationships are explicitly acknowledged, the complete ownership structure, allocation of customer payments, subscription authorization procedures, and responsibility for sensitive traveler information remain unresolved.
 
 ## Misleading Claims
 
