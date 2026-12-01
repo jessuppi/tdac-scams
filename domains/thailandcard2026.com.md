@@ -272,6 +272,12 @@ Its October 2026 refund and cancellation policy states that terminating a member
 
 GrowthSuites LLC's billing support page provides an online cancellation interface requiring customers to authenticate using their OneClubVIP account credentials. It states that cancellation prevents future renewals while preserving membership benefits until the current billing period ends.[^32]
 
+GrowthSuites LLC's Terms and Conditions also permit subscription cancellation by email without requiring customers to access their membership accounts or provide a reason for cancellation. The terms state that cancellation is free, that requests received before the renewal date will be honored, and that customers will receive confirmation by email.[^29]
+
+The terms additionally specify a target response time of two business days for billing disputes and acknowledge customers' right to contact their bank or card issuer.[^29]
+
+These published commitments provide alternative remedies for customers disputing recurring charges, although their implementation in individual cases remains unverified.
+
 Its corporate refund policy also states that the conditions presented during the original purchase or subscription take precedence over its general refund and cancellation provisions.[^33]
 
 The availability of these remedies makes the original checkout disclosures and membership enrollment records particularly important when assessing disputed recurring charges. The cancellation interface was not tested through an authenticated customer account.
