@@ -28,12 +28,15 @@
 
 ## Evidence Assessment
 
+- Evaluate each investigative category independently against relevant evidence.
+- Distinguish misleading commercial representations from legitimate paid assistance.
+- Assess immigration-related claims against official guidance applicable at the relevant time.
 - Distinguish confirmed corporate relationships from suspected associations.
 - Do not treat shared branding, website templates, pricing, or contact information alone as proof of common ownership.
-- Distinguish registered corporate ownership from operational control and individual involvement.
-- Evaluate customer complaints collectively while acknowledging their evidentiary limitations.
-- Do not classify commercial fees alone as evidence of fraud.
-- Reassess existing findings when credible contradictory evidence emerges.
+- Distinguish registered corporate ownership from operational control.
+- Evaluate customer complaints collectively without treating allegations as established facts.
+- Distinguish disputed transactions from independently verified unauthorized charges.
+- Do not interpret missing disclosures as proof of deliberate concealment.
 - Acknowledge material uncertainties without unnecessarily repeating disclaimers.
 
 ## Investigation Workflow
