@@ -1,6 +1,6 @@
 # tdac.in.th
 
-Last updated: October 28, 2026
+Last updated: December 1, 2026
 
 Part of the [Thailand TDAC Scam Tracker](https://github.com/jessuppi/tdac-scams).
 
@@ -9,7 +9,17 @@ Part of the [Thailand TDAC Scam Tracker](https://github.com/jessuppi/tdac-scams)
 
 ## Government Impersonation
 
-The domain `tdac.in.th` uses the name of Thailand's official Digital Arrival Card service and redirects visitors to `tdac.agents.co.th`, where the same branding appears in the page title and main heading. The destination website advertises free submission and instant approval alongside an application button, although Thailand's official government portal is `tdac.immigration.go.th`. The page includes a disclaimer denying government affiliation, but the combination of official-sounding branding and application prompts may still cause travelers to mistake the privately operated service for an official government website.
+The domain `tdac.in.th` combines the acronym of Thailand's mandatory Digital Arrival Card with a Thai country-code domain, potentially creating an impression of government affiliation among travelers unfamiliar with Thailand's official immigration websites.
+
+Public complaints in June 2025 described the website redirecting visitors to the AGENTS commercial TDAC platform and displaying a prominent disclaimer denying government affiliation. The circumstances that prompted these changes have not been independently established.[^1]
+
+A promotional article published by The Nation on July 6, 2025, introduced the AGENTS platform as an alternative to the official government system. The article encouraged travelers using third-party platforms to look for `.co.th` or `.in.th` domains as indicators of Thai registration. However, registration under either domain extension does not establish government affiliation, immigration authorization, or official endorsement.[^2]
+
+On October 17, 2025, Thailand's Ministry of Tourism and Sports reiterated that TDAC registration is free and directed travelers to the Immigration Bureau's official website, `tdac.immigration.go.th`.[^3]
+
+As of December 1, 2026, `tdac.in.th` redirects visitors to `tdac.agents.co.th`, where the official name of Thailand's Digital Arrival Card remains prominent alongside free-registration messaging, instant-approval claims, and an application button. The destination website explicitly denies government affiliation at the top of the page and identifies its application demonstration as a private submission system.[^4]
+
+Although these disclosures distinguish the service from the government portal, the original domain name and continued use of official-sounding branding remain potential sources of confusion. Further findings concerning the destination website are documented in the [tdac.agents.co.th investigation](tdac.agents.co.th.md).
 
 ## Misleading Fees
 
@@ -54,3 +64,8 @@ Public complaints about this TDAC submission service describe payment demands, u
 - `https://tdac.agents.co.th/`
 - `https://agents.co.th/tdac-apply/policy/privacy/`
 - `https://agents.co.th/tdac-apply/policy/data-protection/`
+
+[^1]: https://www.reddit.com/r/Thailand/comments/1l65pwy/warning_tdacinth_now_agentscoth_charges_8_for_tdac/
+[^2]: https://www.nationthailand.com/pr-news/40052186
+[^3]: https://www.mots.go.th/mots_en/news/3764
+[^4]: `https://tdac.in.th/` — redirects to `https://tdac.agents.co.th/`.
