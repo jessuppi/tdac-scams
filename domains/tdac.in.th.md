@@ -117,7 +117,49 @@ Further findings concerning these commercial comparisons are documented in the [
 
 ## Privacy Concerns
 
-The TDAC application collects sensitive passport, contact, and travel information through a private intermediary rather than directly through Thailand's government portal. Its privacy policy permits sharing personal information with affiliates and service providers, and with sister companies for marketing purposes, without identifying those sister companies. However, the same policy states that personally identifiable information will not be shared with third parties, creating ambiguity about which organizations may receive travelers' data. Although the policy offers a self-service option for deleting personal data, it does not specify how long TDAC submission records are retained when no deletion is requested.
+### Collection and Retention of Traveler Information
+
+The private TDAC service collects passport details, personal identifiers, contact information, travel itineraries, accommodation details, and applicable vaccination documentation.
+
+The website advertises automatic saving of unfinished applications, continued access to completed arrival cards, and the ability to reuse information from previous submissions when preparing future applications.[^4]
+
+Although these features provide convenience for returning travelers, they involve retaining personal information beyond the immediate submission process. The Privacy Policy dated April 2, 2025, provides general retention criteria but does not specify retention periods for unfinished drafts, passport records, or completed TDAC applications.[^13]
+
+### Data Controller Responsibilities
+
+The Privacy Policy describes AGENTS CO., LTD. as both a data controller and a data processor, depending on the circumstances. It also assigns data controller responsibilities to users submitting personal information through its platform.[^13]
+
+This distinction is particularly relevant to tour operators and travelers submitting applications on behalf of other people. The policy does not clearly distinguish responsibilities for ordinary individual registrations, group submissions, and subsequent commercial use of traveler information.
+
+### Commercial Data Sharing
+
+The Privacy Policy permits disclosures to affiliated businesses and contracted service providers while also stating that personally identifiable information will not be shared with third parties.[^13]
+
+The separate Data Protection Policy and Terms and Conditions expressly permit sharing information with sister companies for marketing purposes.[^9][^14]
+
+These documents do not identify the participating sister companies or specify which categories of traveler information may be used for commercial promotion.
+
+### Additional Identity Verification
+
+The Terms and Conditions permit AGENTS CO., LTD. to request government-issued photographic identification and potentially a recent bank statement when it considers a purchase to present elevated transaction risk.[^9]
+
+These requirements could result in the collection of financial and identity documentation beyond the information necessary for ordinary TDAC registration. The terms do not establish specific retention periods for such documents.
+
+### Age Restrictions
+
+The Terms and Conditions establish a minimum user age of 16, while the Privacy Policy instructs individuals under 20 not to submit personal information directly. The latter acknowledges that parents may provide information concerning their children.[^9][^13]
+
+These differing age thresholds leave uncertainty regarding whether travelers aged 16 to 19 may independently use the commercial submission service.
+
+### Data Deletion and Accountability
+
+The Privacy Policy describes a self-service account deletion procedure and identifies payment transaction identifiers as an exception to its deletion commitment.[^13]
+
+The Data Protection Policy additionally promises contractual safeguards and supervision when personal data processing is outsourced.[^14]
+
+These provisions provide stated mechanisms for protecting and removing traveler information. However, the available documentation does not establish how deletion requests affect information previously transferred to affiliated businesses or external service providers.
+
+The actual implementation of these privacy safeguards has not been independently audited.
 
 ## Billing or Service Issues
 
@@ -155,3 +197,5 @@ Public complaints about this TDAC submission service describe payment demands, u
 [^10]: `https://agents.co.th/tdac-apply/policy/disclaimer/`
 [^11]: https://tdac.immigration.go.th/manual/en/
 [^12]: `https://agents.co.th/`
+[^13]: `https://agents.co.th/tdac-apply/policy/privacy/`
+[^14]: `https://agents.co.th/tdac-apply/policy/data-protection/`
