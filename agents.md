@@ -38,13 +38,16 @@
 
 ## Investigation Workflow
 
-- Review existing domain investigations before proposing additions or revisions.
-- Prioritize substantive new findings over minor wording changes.
-- Research relevant corporate relationships and associated commercial websites where supported by evidence.
-- Consolidate overlapping findings as investigations expand.
-- Maintain consistency between domain investigations and the repository's comparison table.
+- Review existing investigations and repository documentation before proposing changes.
+- Prioritize substantive findings over minor wording changes.
+- Investigate relevant corporate relationships, associated domains, and shared commercial infrastructure.
+- Consolidate overlapping findings into appropriate subsections.
+- Preserve historical findings while distinguishing subsequent developments.
+- Correct outdated or inaccurate statements when contradictory evidence becomes available.
+- Maintain consistent investigation categories and formatting across domain files.
 - Update comparison table indicators only when documented findings justify a change in classification.
 - Update investigation dates when substantive findings are added or revised.
+- Identify unresolved questions that warrant further research.
 
 ## Repository Changes
 
