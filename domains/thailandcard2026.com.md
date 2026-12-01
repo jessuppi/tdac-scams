@@ -138,13 +138,13 @@ The available evidence does not establish whether GrowthSuites LLC maintains reg
 
 The accumulated evidence identifies three corporate identities associated with overlapping commercial arrival card services:
 
-- **Group Travel JS LTD (United Kingdom):** The declared operator of thailandcard2026.com, subject to compulsory strike-off proceedings and registrar-directed changes to its corporate registrations.[^1][^3]
-- **GrowthSuites LLC (United States):** The declared operator of multiple commercial arrival card websites, payment support infrastructure, and recurring travel membership services. Its relationship with Group Travel JS LTD is explicitly acknowledged in the Terms of Use of arrivalcardonline.com.[^25][^27][^36][^46][^48]
-- **All Visas Pty Ltd (Australia):** A previously declared operator of thailandcard2026.com whose branding remains visible in its compliance disclosures and whose corporate identity appears across other commercial TDAC websites.[^38][^39][^40][^41]
+- **Group Travel JS LTD:** A registered UK company identified as the operator of thailandcard2026.com and subject to documented compulsory strike-off proceedings and registrar-directed changes to its corporate registrations.[^1][^2][^3]
+- **GrowthSuites LLC:** The declared operator of multiple commercial arrival card websites, payment support infrastructure, and recurring travel membership services. Its commercial relationship with Group Travel JS LTD is explicitly acknowledged by arrivalcardonline.com, although its US corporate registration remains independently unverified.[^25][^26][^27][^34][^36][^46][^48]
+- **All Visas Pty Ltd:** An Australian corporate identity appearing in historical compliance disclosures and across several commercial TDAC websites. Its connection to the historical Australian company registration remains unverified.[^38][^39][^40][^41][^42][^43]
 
-The overlapping legal disclosures, shared support channels, residual branding, and identical commercial offerings demonstrate a pattern of interconnected services operating under multiple declared corporate identities.
+The overlapping legal disclosures, shared support channels, residual branding, and matching commercial offerings indicate relationships between several separately branded services, with varying degrees of supporting evidence.
 
-Although certain commercial relationships are explicitly acknowledged, the complete ownership structure, allocation of customer payments, subscription authorization procedures, and responsibility for sensitive traveler information remain unresolved.
+Although certain commercial relationships are explicitly acknowledged, common ownership, the complete corporate structure, payment processing responsibilities, subscription authorization procedures, and responsibility for sensitive traveler information remain unresolved.
 
 ## Misleading Claims
 
