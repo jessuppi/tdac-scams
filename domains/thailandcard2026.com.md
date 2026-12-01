@@ -38,6 +38,8 @@ These publishing practices raise concerns about the authenticity of the website'
 
 The available evidence suggests shared publishing resources or templates across multiple commercial TDAC websites but does not establish that the author's identity is fabricated or that the websites share common ownership.
 
+Related investigations of [thaitouristvisa.com](thaitouristvisa.com.md) and [thailandarrivalcard2025.com](thailandarrivalcard2025.com.md) document further commercial and promotional practices associated with these separately branded TDAC services. The latter investigation also preserves historical findings following the domain's transition to a parked page in November 2026.
+
 Thailandcard2026.com advertises a "Certified expert team" without identifying the relevant professional qualifications, certification bodies, or accreditation standards. Its About Us page similarly promotes professional application review without providing independently verifiable credentials for its personnel.[^9][^50]
 
 The website also advertises 24-hour customer support, responses within one hour in seven languages, and immediate live chat assistance. However, its Terms of Use do not guarantee uninterrupted service availability, and several customer reviews describe difficulties obtaining responses concerning disputed transactions and refund requests.[^1][^9][^13]
