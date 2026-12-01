@@ -270,21 +270,19 @@ These provisions leave customers uncertain about when their payments become nonr
 
 ### Recurring Membership Services
 
-OneClubVIP's own website advertises a seven-day free trial followed by a recurring membership fee of $49.99 per month. This matches the subscription conditions described in the arrivalcardonline.com complaint and several disputed transaction amounts reported by TDAC customers.[^13][^28][^30][^31]
+OneClubVIP advertises a seven-day free trial followed by a recurring membership fee of $49.99 per month. These conditions correspond with the subscription arrangements and disputed transaction amounts described in several customer complaints involving commercial arrival card services.[^13][^28][^30][^31]
 
-GrowthSuites LLC additionally acknowledges that OneClubVIP purchases and membership payments may appear under the GrowthSuites name on customer bank statements, rather than the name of the service purchased.[^32]
+GrowthSuites LLC acknowledges that OneClubVIP purchases and membership payments may appear under the GrowthSuites name on customer bank statements rather than the name of the service purchased.[^32]
 
 Its October 2026 refund and cancellation policy states that terminating a membership prevents future renewals but does not automatically refund an existing billing period.[^33]
 
-GrowthSuites LLC's Terms and Conditions, updated October 29, 2026, state that recurring subscriptions require explicit customer consent and advance disclosure of renewal prices, billing intervals, and cancellation procedures.[^29]
+GrowthSuites LLC's Terms and Conditions, updated October 29, 2026, expressly require customer consent to recurring charges, advance disclosure of renewal prices, billing intervals and cancellation procedures, and confirmation of subscription conditions by email.[^29]
 
-The publicly accessible thailandcard2026.com application form describes its TDAC processing charges and optional eSIM purchase but does not display recurring membership prices, automatic renewal conditions, trial periods, or OneClubVIP subscription disclosures. Its published Terms of Use similarly describe administrative assistance fees without specifically addressing recurring memberships.[^1][^24]
+By contrast, thailandcard2026.com's publicly accessible application form advertises TDAC processing and an optional eSIM purchase without displaying recurring membership prices, trial periods, automatic renewal conditions, or OneClubVIP subscription disclosures. Its Terms of Use similarly describe administrative assistance fees without specifically addressing recurring memberships.[^1][^24]
 
-By contrast, GrowthSuites LLC's Terms and Conditions expressly require customer consent to recurring charges, disclosure of renewal prices and billing intervals, and confirmation of subscription conditions by email.[^29]
+The discrepancy between these published contractual requirements and the publicly accessible TDAC application disclosures warrants further scrutiny, particularly given the repeated customer complaints concerning unexpected subsequent charges.
 
-Given the previously documented customer complaints concerning unexpected recurring charges, this discrepancy warrants further scrutiny of the commercial service's historical checkout procedures and subscription authorization records.
-
-The publicly accessible application form was reviewed without completing a purchase. Consequently, the available evidence does not establish whether additional subscription disclosures appear during subsequent payment stages or whether historical checkout procedures differed from the currently accessible version.
+The application form was reviewed without completing a purchase. Whether additional subscription disclosures appear during subsequent payment stages, whether historical checkout procedures differed, and whether customers expressly authorized recurring charges remain unverified.
 
 ### Related Payment Complaints
 
