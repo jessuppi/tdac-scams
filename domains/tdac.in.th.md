@@ -23,7 +23,15 @@ Although these disclosures distinguish the service from the government portal, t
 
 ## Misleading Fees
 
-The website prominently advertises "TDAC Cost: FREE" and "Instant Approval" alongside its application button, but charges USD $8 (270 THB) for submissions made more than 72 hours before arrival. Although this fee is disclosed farther down the page, paid early submissions are merely held until Thailand's official registration window opens, meaning travelers receive no earlier government processing or approval. This presentation may mislead visitors into believing that payment provides earlier access to the TDAC system or a processing advantage over Thailand's completely free government service.
+In June 2025, public complaints concerning `tdac.in.th` drew attention to its USD $8 TDAC submission fee. The operator subsequently clarified that the charge applied to applications submitted more than 72 hours before arrival and claimed that approximately 97% of customers used its service without payment. It also identified optional eSIM purchases as another source of revenue. The claimed percentage of free submissions has not been independently verified.[^1]
+
+As of December 1, 2026, the destination website at `tdac.agents.co.th` continues to prominently advertise "TDAC Cost: FREE" and "Instant Approval" alongside its application button. A comparison table farther down the page identifies the USD $8 (270 THB) early-submission fee.[^4]
+
+The website explains that early applications remain pending until Thailand's official registration window opens, at which point they are automatically processed. The additional fee therefore purchases advance collection and scheduled submission of traveler information rather than earlier government processing or approval.[^4]
+
+Thailand's Immigration Bureau provides TDAC registration free of charge within the official submission window. Travelers can obtain the same government arrival-card confirmation without purchasing the intermediary's scheduling service.[^3][^5]
+
+Although advance scheduling may provide convenience, the prominence of the free-service and instant-approval messages relative to the conditions of paid submissions may cause travelers to misunderstand the service's pricing and the benefits provided by payment.
 
 ## Deceptive Promotion
 
@@ -69,3 +77,4 @@ Public complaints about this TDAC submission service describe payment demands, u
 [^2]: https://www.nationthailand.com/pr-news/40052186
 [^3]: https://www.mots.go.th/mots_en/news/3764
 [^4]: `https://tdac.in.th/` — redirects to `https://tdac.agents.co.th/`.
+[^5]: https://tdac.immigration.go.th/manual/en/faq.html
