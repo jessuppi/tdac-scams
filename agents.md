@@ -9,6 +9,17 @@
 - Never publish street addresses, telephone numbers, or unrelated personal information.
 - Preserve historical findings unless evidence warrants correction or consolidation.
 
+## Source and Citation Standards
+
+- Support substantive factual claims with relevant citations.
+- Prefer original sources over secondary reporting.
+- Format investigated commercial website URLs as unclickable inline code.
+- Preserve clickable links to official government records and independent reference sources.
+- Distinguish current website content from historical or archived versions.
+- Attribute customer complaints without presenting their allegations as independently verified facts.
+- Never fabricate citations, source contents, or verification results.
+- Reuse existing references where appropriate and avoid duplicate footnotes.
+
 ## Repository Changes
 
 - Obtain approval before making changes.
