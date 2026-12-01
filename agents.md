@@ -30,6 +30,14 @@
 - Reassess existing findings when credible contradictory evidence emerges.
 - Acknowledge material uncertainties without unnecessarily repeating disclaimers.
 
+## Research Boundaries
+
+- Research publicly accessible information.
+- Focus on commercial practices, corporate accountability, consumer protection, and immigration-related claims.
+- Do not publish individual names or personal identifying information.
+- Describe relevant corporate roles and responsibilities without naming individuals.
+- Avoid speculation about personal motivations or private activities.
+
 ## Investigation Workflow
 
 - Review existing domain investigations before proposing additions or revisions.
