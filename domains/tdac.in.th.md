@@ -89,7 +89,31 @@ Although these commercial arrangements are disclosed in the legal documents, the
 
 ## Misleading Claims
 
-The website advertises "Instant Approval" alongside its application button, although submitting a TDAC produces a confirmation document rather than permission to enter Thailand. Entry remains subject to immigration checks. On the submission website reached through `tdac.in.th`, the group-submission guide claims up to 100 travelers, while its comparison table advertises an "Unlimited" traveler limit. The associated corporate website, `agents.co.th`, separately says its portal handles 25 to 80 traveler profiles simultaneously. Thailand's Immigration Bureau permits only 10 travelers per official TDAC submission, and the operator does not explain how these figures relate to one another or how larger groups are processed through the government's system. Together, these claims may mislead travelers about the official TDAC process and its capabilities.
+### Approval and Processing Times
+
+The submission website advertises "Instant Approval," lists an approval time of zero to five minutes, and claims that arrival-card documents are delivered within three minutes of the earliest available submission window.[^4]
+
+However, TDAC registration generates an arrival-card confirmation rather than immigration authorization. The Immigration Bureau explicitly distinguishes the TDAC from a visa, and travelers remain subject to immigration processing upon arrival.[^5][^11]
+
+The operator also advertises automatic submission retries until successful. Although this may provide practical convenience, the advertised processing times are not accompanied by independently verified performance statistics or guarantees from Thailand's Immigration Bureau.
+
+### Group Submission Capabilities
+
+The submission website advertises unlimited travelers per submission while its application guide describes a maximum of 100 travelers. The associated corporate website, `agents.co.th`, separately describes simultaneous processing of between 25 and 80 traveler profiles while also advertising unlimited group submissions.[^4][^12]
+
+Thailand's Immigration Bureau permits a maximum of 10 travelers per official group application.[^5]
+
+Although a commercial intermediary could accommodate larger groups by dividing applications into separate government submissions, the operator does not explain how its different advertised limits relate to one another or how larger groups are processed through the official system.
+
+### Application Corrections and Resubmissions
+
+The corporate website presents resubmission functionality as an advantage of its commercial service, claiming that the official government system does not support resubmissions.[^12]
+
+This comparison contradicts the Immigration Bureau's published guidance. Travelers may correct eligible information through the official Update Arrival Card function or submit a new application when particular details cannot be edited. The most recent valid submission takes precedence.[^5]
+
+While the intermediary may provide additional conveniences such as saved application details and simplified group management, these features do not establish that travelers must use its service to correct or replace an existing TDAC registration.
+
+Further findings concerning these commercial comparisons are documented in the [agents.co.th investigation](agents.co.th.md).
 
 ## Privacy Concerns
 
@@ -129,3 +153,5 @@ Public complaints about this TDAC submission service describe payment demands, u
 [^8]: `https://agents.co.th/tdac-apply/about/`
 [^9]: `https://agents.co.th/tdac-apply/policy/terms-and-conditions/`
 [^10]: `https://agents.co.th/tdac-apply/policy/disclaimer/`
+[^11]: https://tdac.immigration.go.th/manual/en/
+[^12]: `https://agents.co.th/`
