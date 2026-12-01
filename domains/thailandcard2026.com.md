@@ -30,7 +30,7 @@ These commercial practices raise concerns about pricing transparency, informed p
 
 ## Deceptive Promotion
 
-Thailandcard2026.com publishes immigration and travel guides attributed to James Walcott, identified as a "Senior Travel Writer." His biography claims more than eight years of experience covering Caribbean travel, immigration, and culture. The same author name, professional title, and biography appear on the separately branded commercial TDAC websites `thaitouristvisa.com` and `thailandarrivalcard2025.com`.[^4][^5][^6]
+Thailandcard2026.com publishes immigration and travel guides attributed to an author identified as a "Senior Travel Writer." The accompanying biography claims more than eight years of experience covering Caribbean travel, immigration, and culture. Identical author attribution, professional titles, and biographical information appear on the separately branded commercial TDAC websites `thaitouristvisa.com` and `thailandarrivalcard2025.com`.[^4][^5][^6]
 
 Furthermore, thailandcard2026.com publishes substantially identical articles under different titles, including "Your First Trip to Thailand 2026," "Thailand Visa and Entry Guide 2026," and "Thailand Digital Arrival Card 2026." These articles target different travel and immigration search queries while directing readers toward the website's commercial TDAC application service.[^4][^7][^8]
 
@@ -66,11 +66,11 @@ The continued use of outdated corporate information in the website's legal discl
 
 The available evidence does not establish the specific circumstances that prompted the registrar's intervention or whether the company has contested its decision.
 
-Companies House records identify José Brioso Márquez as Group Travel JS LTD's sole director, company secretary, and person with significant control since its incorporation on April 22, 2025. His declared controlling interests include at least 75% of the company's shares and voting rights, together with the authority to appoint or remove directors.[^51][^52]
+Companies House records identify the same individual as Group Travel JS LTD's sole director, company secretary, and person with significant control since its incorporation on April 22, 2025. The declared controlling interests include at least 75% of the company's shares and voting rights, together with the authority to appoint or remove directors.[^51][^52]
 
 The registrar's intervention on June 30, 2026, extended beyond the company's registered office, encompassing its director, secretary, and controlling shareholder correspondence registrations.[^3]
 
-These official records establish the company's declared management and ownership structure during the period covered by the documented TDAC customer complaints and compulsory strike-off proceedings. However, they do not independently establish Brioso Márquez's involvement in individual transactions, website operations, or the commercial arrangements with GrowthSuites LLC.
+These official records establish the company's declared management structure and concentration of corporate control during the period covered by the documented TDAC customer complaints and compulsory strike-off proceedings. However, responsibility for individual transactions, website operations, and the commercial arrangements with GrowthSuites LLC remains unverified.
 
 ### All Visas Corporate Identity
 
