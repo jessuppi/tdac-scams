@@ -44,6 +44,10 @@
 - Review existing investigations and repository documentation before proposing changes.
 - Prioritize substantive findings over minor wording changes.
 - Investigate relevant corporate relationships, associated domains, and shared commercial infrastructure.
+- Check whether newly discovered domains are already documented in the repository.
+- Propose separate investigations for relevant commercial TDAC websites when sufficient evidence is available.
+- Cross-reference related investigations where documented commercial or corporate relationships exist.
+- Avoid transferring findings or classifications between associated domains without domain-specific evidence.
 - Consolidate overlapping findings into appropriate subsections.
 - Preserve historical findings while distinguishing subsequent developments.
 - Correct outdated or inaccurate statements when contradictory evidence becomes available.
