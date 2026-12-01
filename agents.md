@@ -2,11 +2,14 @@
 
 ## Research and Editorial Standards
 
-- Verify factual claims against publicly accessible, reliable sources.
+- Focus on commercial practices, corporate accountability, consumer protection, and immigration-related claims.
+- Verify factual claims against reliable, publicly accessible sources.
 - Prioritize official records and primary sources.
 - Distinguish documented facts, customer allegations, and investigative conclusions.
 - Do not present unverified suspicions as established facts.
-- Never publish street addresses, telephone numbers, or unrelated personal information.
+- Never publish individual names, street addresses, telephone numbers, or other personal identifying information.
+- Describe relevant corporate roles and responsibilities without naming individuals.
+- Avoid speculation about personal motivations or private activities.
 - Preserve historical findings unless evidence warrants correction or consolidation.
 
 ## Source and Citation Standards
@@ -29,14 +32,6 @@
 - Do not classify commercial fees alone as evidence of fraud.
 - Reassess existing findings when credible contradictory evidence emerges.
 - Acknowledge material uncertainties without unnecessarily repeating disclaimers.
-
-## Research Boundaries
-
-- Research publicly accessible information.
-- Focus on commercial practices, corporate accountability, consumer protection, and immigration-related claims.
-- Do not publish individual names or personal identifying information.
-- Describe relevant corporate roles and responsibilities without naming individuals.
-- Avoid speculation about personal motivations or private activities.
 
 ## Investigation Workflow
 
