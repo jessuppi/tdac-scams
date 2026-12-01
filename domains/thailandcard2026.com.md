@@ -66,6 +66,12 @@ The continued use of outdated corporate information in the website's legal discl
 
 The available evidence does not establish the specific circumstances that prompted the registrar's intervention or whether the company has contested its decision.
 
+Companies House records identify José Brioso Márquez as Group Travel JS LTD's sole director, company secretary, and person with significant control since its incorporation on April 22, 2025. His declared controlling interests include at least 75% of the company's shares and voting rights, together with the authority to appoint or remove directors.[^51][^52]
+
+The registrar's intervention on June 30, 2026, extended beyond the company's registered office, encompassing its director, secretary, and controlling shareholder correspondence registrations.[^3]
+
+These official records establish the company's declared management and ownership structure during the period covered by the documented TDAC customer complaints and compulsory strike-off proceedings. However, they do not independently establish Brioso Márquez's involvement in individual transactions, website operations, or the commercial arrangements with GrowthSuites LLC.
+
 Different indexed versions of thailandcard2026.com's Google Compliance Disclaimer identify different corporate entities as responsible for its commercial TDAC services. An earlier indexed version identifies Australia's All Visas Pty Ltd, while another identifies the UK's Group Travel JS LTD.[^38]
 
 All Visas Pty Ltd is also identified as the operator of several separately branded travel assistance websites, including `allivisas.com`, `tdacth.com`, and `easytdac.com`. The latter two specifically offer commercial Thailand Digital Arrival Card assistance.[^39][^40][^41]
@@ -322,3 +328,5 @@ Taken together, the shared customer support infrastructure, published membership
 [^48]: `https://thailanddigitalarrivalcardweb.com/`
 [^49]: https://www.thailand.go.th/issue-focus-detail/thailand-digital-arrival-card-tdac-to-start-on-1-may-2025?hl=en
 [^50]: `https://thailandcard2026.com/about-us`
+[^51]: https://find-and-update.company-information.service.gov.uk/company/16399357/officers
+[^52]: https://find-and-update.company-information.service.gov.uk/company/16399357/persons-with-significant-control
