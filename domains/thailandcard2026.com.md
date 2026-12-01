@@ -126,13 +126,17 @@ The precise contractual arrangements, historical changes in operational control,
 
 ### Conflicting Corporate Jurisdictions
 
-Further inconsistencies appear in the corporate disclosures published by GrowthSuites LLC. The legal information page at `travelgroupjs.com` identifies Florida as the company's jurisdiction, whereas its corporate website identifies GrowthSuites LLC as a Delaware limited liability company formed on November 15, 2022.[^26][^34]
+An indexed version of the legal information page at `travelgroupjs.com` identifies Florida as GrowthSuites LLC's corporate jurisdiction, whereas earlier indexed versions of its corporate website identify it as a Delaware limited liability company formed on November 15, 2022.[^26][^34]
 
-GrowthSuites LLC's Terms and Conditions also identify Delaware as its corporate jurisdiction and specify Delaware law as governing its commercial agreements.[^29]
+Earlier indexed versions of GrowthSuites LLC's Terms and Conditions also explicitly identified Delaware law as governing its commercial agreements.[^29]
 
-Furthermore, its corporate website directly advertises Thailand Digital Arrival Card assistance starting at $50, providing additional first-party evidence of its involvement in commercial TDAC services.[^27]
+However, versions of the corporate website reviewed on December 1, 2026, no longer explicitly identify Delaware as the company's jurisdiction of formation. Its company information page and homepage instead describe its registration in more general United States terms, while its Terms and Conditions refer to the laws of its unspecified state of formation.[^27][^29][^34]
 
-The available evidence does not establish whether GrowthSuites LLC maintains registrations in multiple US jurisdictions or whether its inconsistent disclosures reflect outdated corporate information.
+Despite these wording changes, the company information page retains its stated formation date and Delaware registered office information. Its published revision date also remains October 26, 2026, while its Terms and Conditions remain dated October 29, 2026.[^29][^34]
+
+GrowthSuites LLC's corporate website continues to advertise Thailand Digital Arrival Card assistance starting at $50 through an interactive application demonstration.[^27]
+
+These developments leave the company's jurisdiction of formation and registration status unresolved. The available evidence does not establish the reasons for the revised corporate disclosures or whether the company maintains registrations in multiple US jurisdictions.
 
 ### Corporate Accountability
 
