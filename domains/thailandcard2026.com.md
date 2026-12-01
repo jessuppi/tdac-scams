@@ -58,6 +58,14 @@ The two websites publish substantially different refund conditions. Enterthailan
 
 These overlapping corporate disclosures and differing contractual conditions raise questions about the consistency of the operator's commercial practices and which policies govern individual customer transactions. The available evidence indicates a connection between the two websites but does not independently establish shared payment infrastructure or centralized application processing.
 
+Another commercial TDAC website, `thailandarrivaldigitalcard.com`, explicitly identifies GrowthSuites LLC as its operator in its Legal Disclosure and Terms of Use. The website also links directly to the GrowthSuites corporate website and advertises TDAC assistance for $49.99, acknowledging that no government registration fee applies.[^36][^37]
+
+These first-party disclosures establish that GrowthSuites LLC is publicly identified as the operator of a separately branded TDAC service, in addition to its documented involvement in customer support, travel memberships, and payment assistance.
+
+Notably, the advertised TDAC service fee matches OneClubVIP's monthly membership price. This demonstrates why identical transaction amounts alone cannot reliably distinguish arrival card purchases from recurring membership charges.[^31][^36]
+
+The available evidence does not establish whether thailandarrivaldigitalcard.com and thailandcard2026.com share application processing systems, customer databases, or payment infrastructure.
+
 ### Payment and Subscription Infrastructure
 
 Thailandcard2026.com directs customers to a support email using the `travelgroupjs.com` domain. However, that domain operates a payment assistance portal identifying GrowthSuites LLC, rather than Group Travel JS LTD, as its responsible corporate entity.[^1][^25][^26]
@@ -235,3 +243,5 @@ Taken together, the shared customer support infrastructure, published membership
 [^33]: `https://growthsuites.com/refunds/`
 [^34]: `https://growthsuites.com/company/`
 [^35]: `https://growthsuites.com/privacy/`
+[^36]: `https://thailandarrivaldigitalcard.com/legal-disclosure`
+[^37]: `https://thailandarrivaldigitalcard.com/terms-of-use`
