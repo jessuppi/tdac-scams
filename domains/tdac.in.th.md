@@ -61,7 +61,31 @@ Together, the operator's competitor classifications, promotional media coverage,
 
 ## Hidden Disclosures
 
-The website displays a disclaimer at the top stating that it is not affiliated with the Thai government and directing travelers to the official TDAC portal. However, the page title and main application area emphasize the government form's name, "TDAC Cost: FREE," and "Instant Approval" without equally prominent identification of the private operator. The USD $8 charge for applications submitted more than 72 hours early appears farther down the page. Travelers may therefore encounter the free-service message and application button before understanding when the intermediary charges a fee.
+### Corporate Identity
+
+Although the destination website prominently denies government affiliation, its primary application area does not identify the legal entity responsible for providing the commercial TDAC service.
+
+A separate service information page identifies AGENTS CO., LTD. as the private travel agency responsible for the platform. Its Terms and Conditions likewise identify AGENTS CO., LTD. as the contracting entity.[^8][^9]
+
+The submission website also features a promotional video from Thai Visa Centre, while an account representing Thai Visa Centre appears throughout its public discussion section with verified administrator status.[^4]
+
+These findings document Thai Visa Centre's involvement in promoting the platform and providing administrative responses to travelers. However, the precise corporate and contractual relationship between the two businesses is not explained in the reviewed disclosures.
+
+### Contractual Limitations
+
+The published Terms and Conditions broadly exclude liability for consequential losses and seek to limit aggregate liability to the greater of one dollar or the amount paid by the customer during the preceding month.[^9]
+
+For travelers using the free submission service, this provision could substantially restrict compensation for service-related losses if enforceable.
+
+The prominence of instant-approval and reliability claims contrasts with these contractual limitations, which appear in a separate legal document accessible through the website footer.
+
+### Affiliate Revenue and Third-Party Services
+
+The Terms and Conditions and Disclaimer disclose that purchases made through certain affiliate links may generate commissions for AGENTS CO., LTD.[^9][^10]
+
+The Terms and Conditions also disclaim responsibility for third-party services and their handling of customer information, while permitting information sharing with companies under common ownership or control for promotional purposes.[^9]
+
+Although these commercial arrangements are disclosed in the legal documents, the respective responsibilities of participating businesses and third-party service providers are not clearly explained alongside the primary TDAC application prompt.
 
 ## Misleading Claims
 
@@ -102,3 +126,6 @@ Public complaints about this TDAC submission service describe payment demands, u
 [^5]: https://tdac.immigration.go.th/manual/en/faq.html
 [^6]: `https://tdac.agents.co.th/scam`
 [^7]: https://www.reddit.com/r/ThailandTourism/comments/1sd9347/misleading_tdac_scam_alert_on_tdacagentscoth/
+[^8]: `https://agents.co.th/tdac-apply/about/`
+[^9]: `https://agents.co.th/tdac-apply/policy/terms-and-conditions/`
+[^10]: `https://agents.co.th/tdac-apply/policy/disclaimer/`
