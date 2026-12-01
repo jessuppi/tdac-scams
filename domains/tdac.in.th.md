@@ -41,7 +41,7 @@ Although advance scheduling may provide convenience, the prominence of the free-
 
 The operator publishes a TDAC scam warning page classifying 29 competing websites as scams or untrusted operators. Several competitors, including `tdac.info` and `thailandarrivalcard2025.com`, are explicitly labeled as confirmed scams. Meanwhile, the operator places its own commercial service alongside Thailand's official government portal as a trusted submission option.[^6]
 
-The comparison presents the operator's platform as superior to the government website across numerous features, including language availability, application editing, group submissions, reliability, customer support, and additional travel services. However, the page does not provide an independent assessment methodology substantiating these comparative ratings.
+The comparison presents the operator's platform as superior to the government website across numerous features, including language availability, application editing, group submissions, reliability, customer support, and additional travel services. However, the page does not provide an independent assessment methodology substantiating these comparative ratings.[^6]
 
 The operator's financial interest in attracting travelers to its own platform creates a conflict of interest when evaluating competing commercial services. The warning page therefore functions as both consumer guidance and commercial promotion.
 
@@ -57,7 +57,7 @@ Although published by an established news organization, the article appeared in 
 
 As of December 1, 2026, the submission website displays live traveler activity and more than 1,500 comments alongside its free-registration and instant-approval messaging.[^4]
 
-The platform additionally promotes eSIM purchases, insurance, airport assistance, and other travel services. These offerings provide further commercial opportunities beyond the early-submission fee.
+The platform additionally promotes eSIM purchases, insurance, airport assistance, and other travel services. These offerings provide further commercial opportunities beyond the early-submission fee.[^4][^9][^10]
 
 Together, the operator's competitor classifications, promotional media coverage, activity indicators, and comparative performance claims may create an impression of independently established authority and reliability that exceeds the available supporting evidence.
 
@@ -65,7 +65,7 @@ Together, the operator's competitor classifications, promotional media coverage,
 
 ### Corporate Identity
 
-Although the destination website prominently denies government affiliation, its primary application area does not identify the legal entity responsible for providing the commercial TDAC service.
+Although the destination website prominently denies government affiliation, its primary application area does not identify the legal entity responsible for providing the commercial TDAC service.[^4]
 
 A separate service information page identifies AGENTS CO., LTD. as the private travel agency responsible for the platform. Its Terms and Conditions likewise identify AGENTS CO., LTD. as the contracting entity.[^8][^9]
 
@@ -79,7 +79,7 @@ The published Terms and Conditions broadly exclude liability for consequential l
 
 For travelers using the free submission service, this provision could substantially restrict compensation for service-related losses if enforceable.
 
-The prominence of instant-approval and reliability claims contrasts with these contractual limitations, which appear in a separate legal document accessible through the website footer.
+The prominence of instant-approval and reliability claims contrasts with these contractual limitations, which appear in a separate legal document accessible through the website footer.[^4][^9]
 
 ### Affiliate Revenue and Third-Party Services
 
@@ -97,7 +97,7 @@ The submission website advertises "Instant Approval," lists an approval time of 
 
 However, TDAC registration generates an arrival-card confirmation rather than immigration authorization. The Immigration Bureau explicitly distinguishes the TDAC from a visa, and travelers remain subject to immigration processing upon arrival.[^5][^11]
 
-The operator also advertises automatic submission retries until successful. Although this may provide practical convenience, the advertised processing times are not accompanied by independently verified performance statistics or guarantees from Thailand's Immigration Bureau.
+The operator also advertises automatic submission retries until successful. Although this may provide practical convenience, the advertised processing times are not accompanied by independently verified performance statistics or guarantees from Thailand's Immigration Bureau.[^4]
 
 ### Group Submission Capabilities
 
@@ -121,7 +121,7 @@ Further findings concerning these commercial comparisons are documented in the [
 
 ### Collection and Retention of Traveler Information
 
-The private TDAC service collects passport details, personal identifiers, contact information, travel itineraries, accommodation details, and applicable vaccination documentation.
+The private TDAC service collects passport details, personal identifiers, contact information, travel itineraries, accommodation details, and applicable vaccination documentation.[^4][^13]
 
 The website advertises automatic saving of unfinished applications, continued access to completed arrival cards, and the ability to reuse information from previous submissions when preparing future applications.[^4]
 
@@ -199,7 +199,7 @@ The available responses do not establish that the individual complaints formed p
 
 The Refund Policy, last updated May 15, 2025, provides for full refunds of early-submission fees when travelers cancel their trips or cancel the service more than seven days before arrival.[^19]
 
-The policy incorrectly describes early TDAC submissions as visa applications and does not expressly establish refund eligibility for failed submissions, duplicate payments, incorrect charges, or processing delays.
+The policy incorrectly describes early TDAC submissions as visa applications and does not expressly establish refund eligibility for failed submissions, duplicate payments, incorrect charges, or processing delays.[^19]
 
 Separate refund conditions apply to airport assistance, transportation, and eSIM purchases. Downloaded eSIMs are classified as non-refundable, without an expressly stated exception for activation or connectivity failures.[^19]
 
