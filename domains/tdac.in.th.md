@@ -13,6 +13,8 @@ The domain `tdac.in.th` combines the acronym of Thailand's mandatory Digital Arr
 
 Public complaints in June 2025 described the website redirecting visitors to the AGENTS commercial TDAC platform and displaying a prominent disclaimer denying government affiliation. The circumstances that prompted these changes have not been independently established.[^1]
 
+Historical references also include a Wikipedia discussion and two Quora discussions concerning TDAC websites and immigration enforcement. Their contents have not been reverified.[^20][^21][^22]
+
 A promotional article published by The Nation on July 6, 2025, introduced the AGENTS platform as an alternative to the official government system. The article encouraged travelers using third-party platforms to look for `.co.th` or `.in.th` domains as indicators of Thai registration. However, registration under either domain extension does not establish government affiliation, immigration authorization, or official endorsement.[^2]
 
 On October 17, 2025, Thailand's Ministry of Tourism and Sports reiterated that TDAC registration is free and directed travelers to the Immigration Bureau's official website, `tdac.immigration.go.th`.[^3]
@@ -43,7 +45,7 @@ The comparison presents the operator's platform as superior to the government we
 
 The operator's financial interest in attracting travelers to its own platform creates a conflict of interest when evaluating competing commercial services. The warning page therefore functions as both consumer guidance and commercial promotion.
 
-A Reddit discussion in 2026 specifically criticized this presentation for potentially misleading travelers searching for information about fraudulent TDAC websites.[^7]
+A Reddit discussion in 2026 specifically criticized this presentation for potentially misleading travelers searching for information about fraudulent TDAC websites.[^7] A previously recorded Quora discussion concerns search-engine rankings; its contents have not been reverified.[^23]
 
 ### Promotional Media Coverage
 
@@ -167,6 +169,8 @@ The actual implementation of these privacy safeguards has not been independently
 
 Public complaints concerning `tdac.in.th` and `tdac.agents.co.th` describe unexpected payment requests, application difficulties, refund requests, and unanswered support inquiries.
 
+The earlier investigation also listed a Facebook video as reference material; its contents have not been reverified.[^24]
+
 A November 30, 2025 Trustpilot reviewer reported previously using the submission service successfully but subsequently encountering difficulties selecting an accommodation area code. The reviewer claimed that email and live chat inquiries remained unanswered for more than six weeks.[^15]
 
 A separate February 16, 2026 review complained about encountering an $8 payment request for TDAC registration.[^15]
@@ -209,32 +213,12 @@ Travelers disputing payments should retain their receipts, application confirmat
 
 The documented complaints raise concerns regarding pricing consistency, customer support, and refund procedures, but do not independently establish unauthorized transactions or systematic service failures.
 
-## References
-
-- https://tdac.immigration.go.th/manual/en/faq.html
-- https://www.mots.go.th/mots_en/news/3764
-- https://en.wikipedia.org/wiki/Talk:Thailand_Digital_Arrival_Card
-- https://www.reddit.com/r/Thailand/comments/1l65pwy/warning_tdacinth_now_agentscoth_charges_8_for_tdac/
-- https://www.quora.com/Are-tdac-info-and-tdac-in-th-fake-Thailand-TDAC-websites
-- https://www.quora.com/Why-wont-Thai-Immigration-shut-down-tdac-in-th-scam
-- https://www.quora.com/Why-does-the-tdac-in-th-scam-site-rank-so-high-on-Google
-- https://www.trustpilot.com/review/tdac.in.th
-- https://www.trustpilot.com/review/tdac.agents.co.th
-- https://www.facebook.com/reel/798433356270385
-- `https://tdac.agents.co.th/comments/2`
-- `https://tdac.in.th/`
-- `https://tdac.in.th/scam`
-- `https://tdac.agents.co.th/comments/18`
-- `https://tdac.agents.co.th/`
-- `https://agents.co.th/tdac-apply/policy/privacy/`
-- `https://agents.co.th/tdac-apply/policy/data-protection/`
-
 [^1]: https://www.reddit.com/r/Thailand/comments/1l65pwy/warning_tdacinth_now_agentscoth_charges_8_for_tdac/
 [^2]: https://www.nationthailand.com/pr-news/40052186
 [^3]: https://www.mots.go.th/mots_en/news/3764
 [^4]: `https://tdac.in.th/` — redirects to `https://tdac.agents.co.th/`.
 [^5]: https://tdac.immigration.go.th/manual/en/faq.html
-[^6]: `https://tdac.agents.co.th/scam`
+[^6]: Original warning-page URL: `https://tdac.in.th/scam`; destination warning-page URL: `https://tdac.agents.co.th/scam`.
 [^7]: https://www.reddit.com/r/ThailandTourism/comments/1sd9347/misleading_tdac_scam_alert_on_tdacagentscoth/
 [^8]: `https://agents.co.th/tdac-apply/about/`
 [^9]: `https://agents.co.th/tdac-apply/policy/terms-and-conditions/`
@@ -248,3 +232,8 @@ The documented complaints raise concerns regarding pricing consistency, customer
 [^17]: `https://tdac.agents.co.th/comments/18`
 [^18]: https://www.trustpilot.com/review/tdac.in.th
 [^19]: `https://agents.co.th/tdac-apply/policy/refund/`
+[^20]: https://en.wikipedia.org/wiki/Talk:Thailand_Digital_Arrival_Card
+[^21]: https://www.quora.com/Are-tdac-info-and-tdac-in-th-fake-Thailand-TDAC-websites
+[^22]: https://www.quora.com/Why-wont-Thai-Immigration-shut-down-tdac-in-th-scam
+[^23]: https://www.quora.com/Why-does-the-tdac-in-th-scam-site-rank-so-high-on-Google
+[^24]: https://www.facebook.com/reel/798433356270385
