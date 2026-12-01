@@ -52,6 +52,15 @@
 - Update investigation dates when substantive findings are added or revised.
 - Identify unresolved questions that warrant further research.
 
+## Publication Review
+
+- Check revised content for factual consistency and compliance with anonymity requirements.
+- Verify that all footnote references resolve correctly.
+- Ensure that historical and current findings are clearly distinguished.
+- Check for contradictory statements, duplicated findings, and unsupported conclusions.
+- Confirm that investigation findings remain consistent with the comparison table.
+- Report unresolved material issues rather than silently overlooking them.
+
 ## Repository Changes
 
 - Obtain approval before making changes.
