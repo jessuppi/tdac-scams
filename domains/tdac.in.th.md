@@ -163,7 +163,51 @@ The actual implementation of these privacy safeguards has not been independently
 
 ## Billing or Service Issues
 
-Public complaints about this TDAC submission service describe payment demands, unexpected charges, refund requests, and unanswered support inquiries. A reviewer on the `tdac.in.th` Trustpilot page reported encountering a payment demand at the final application stage and abandoning the process without paying. Separately, a commenter on `tdac.agents.co.th` reported being charged within the advertised free 72-hour window, including duplicate charges involving two applicants. Another comment requested a refund after payment. A reviewer on the `tdac.agents.co.th` Trustpilot page reported difficulty completing an application because of an address-code issue, with live chat and email inquiries going unanswered for more than six weeks.
+### Customer Complaints
+
+Public complaints concerning `tdac.in.th` and `tdac.agents.co.th` describe unexpected payment requests, application difficulties, refund requests, and unanswered support inquiries.
+
+A November 30, 2025 Trustpilot reviewer reported previously using the submission service successfully but subsequently encountering difficulties selecting an accommodation area code. The reviewer claimed that email and live chat inquiries remained unanswered for more than six weeks.[^15]
+
+A separate February 16, 2026 review complained about encountering an $8 payment request for TDAC registration.[^15]
+
+Earlier observations of the operator's public discussion section also documented allegations of charges within the advertised free submission window, including duplicate charges involving two applicants. These particular comments could not be relocated during the December 1, 2026 review of the website's changing discussion archive.[^16][^17]
+
+### Disputed Pricing and Operator Responses
+
+A March 2026 Trustpilot reviewer reported encountering a $50 payment request at the final application stage but clarified that no payment was completed.[^18]
+
+In an updated response dated October 18, 2026, the operator denied ever charging $50 for TDAC registration and asserted that its maximum early-submission fee was $7. The reviewer subsequently acknowledged the possibility of having encountered a different commercial website.[^18]
+
+Consequently, the reported $50 payment request cannot reliably be attributed to this operator.
+
+However, the operator's assertion that its maximum early-submission fee was $7 conflicts with the $8 fee advertised on its submission website as of December 1, 2026.[^4]
+
+### Handling of Negative Reviews
+
+During October 2026, the operator published substantially identical responses to numerous negative Trustpilot reviews across both domain profiles, characterizing the complaints as part of a coordinated harassment campaign.[^15][^18]
+
+The March 2026 reviewer explicitly disputed these allegations. The operator subsequently acknowledged that the review might have been incorrectly flagged and apologized for that possibility.[^18]
+
+The available responses do not establish that the individual complaints formed part of a coordinated campaign. Responding to consumer criticism with generalized allegations of criminal misconduct rather than addressing specific service concerns may discourage legitimate complaints.
+
+### Refund Conditions
+
+The Refund Policy, last updated May 15, 2025, provides for full refunds of early-submission fees when travelers cancel their trips or cancel the service more than seven days before arrival.[^19]
+
+The policy incorrectly describes early TDAC submissions as visa applications and does not expressly establish refund eligibility for failed submissions, duplicate payments, incorrect charges, or processing delays.
+
+Separate refund conditions apply to airport assistance, transportation, and eSIM purchases. Downloaded eSIMs are classified as non-refundable, without an expressly stated exception for activation or connectivity failures.[^19]
+
+A traveler posting in the operator's public discussion section reported purchasing replacement eSIMs after experiencing connectivity problems with those obtained through the TDAC platform. The ultimate resolution of this complaint is unclear.[^16]
+
+### Consumer Remedies
+
+The operator's published Refund Policy provides a customer support contact channel for refund-related complaints.[^19]
+
+Travelers disputing payments should retain their receipts, application confirmations, and relevant correspondence. If a billing dispute remains unresolved, they may contact their payment provider to inquire about available dispute procedures.
+
+The documented complaints raise concerns regarding pricing consistency, customer support, and refund procedures, but do not independently establish unauthorized transactions or systematic service failures.
 
 ## References
 
@@ -199,3 +243,8 @@ Public complaints about this TDAC submission service describe payment demands, u
 [^12]: `https://agents.co.th/`
 [^13]: `https://agents.co.th/tdac-apply/policy/privacy/`
 [^14]: `https://agents.co.th/tdac-apply/policy/data-protection/`
+[^15]: https://www.trustpilot.com/review/tdac.agents.co.th
+[^16]: `https://tdac.agents.co.th/comments/2`
+[^17]: `https://tdac.agents.co.th/comments/18`
+[^18]: https://www.trustpilot.com/review/tdac.in.th
+[^19]: `https://agents.co.th/tdac-apply/policy/refund/`
